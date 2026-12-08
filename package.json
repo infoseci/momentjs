@@ -69,7 +69,7 @@
         "karma-chrome-launcher": "latest",
         "karma-firefox-launcher": "latest",
         "karma-qunit": "latest",
-        "karma-sauce-launcher": "4.1.4",
+        "karma-sauce-launcher": "4.3.6",
         "load-grunt-tasks": "latest",
         "lodash": ">=4.17.19",
         "node-qunit": "latest",
@@ -98,12 +98,14 @@
         }
     },
     "scripts": {
+        "postinstall": "node scripts/patch-karma-sauce-launcher.js",
+        "test:tooling": "node test/tooling/karma-sauce-launcher.js",
         "ts3.1-typescript-test": "cross-env node_modules/typescript3/bin/tsc --project ts3.1-typing-tests",
         "typescript-test": "cross-env node_modules/typescript/bin/tsc --project typing-tests",
         "test": "grunt test",
-        "eslint": "eslint Gruntfile.js tasks src",
-        "prettier-check": "prettier --check Gruntfile.js tasks src",
-        "prettier-fmt": "prettier --write Gruntfile.js tasks src",
+        "eslint": "eslint Gruntfile.js tasks src scripts/patch-karma-sauce-launcher.js test/tooling",
+        "prettier-check": "prettier --check Gruntfile.js tasks src scripts/patch-karma-sauce-launcher.js test/tooling",
+        "prettier-fmt": "prettier --write Gruntfile.js tasks src scripts/patch-karma-sauce-launcher.js test/tooling",
         "coverage": "nyc npm test && nyc report",
         "coveralls": "nyc npm test && nyc report --reporter=text-lcov | coveralls"
     },
