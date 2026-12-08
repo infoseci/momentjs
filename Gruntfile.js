@@ -150,6 +150,9 @@ module.exports = function (grunt) {
             'ts3.1-typescript-test': {
                 command: 'npm run ts3.1-typescript-test',
             },
+            'tooling-test': {
+                command: 'npm run test:tooling',
+            },
             coveralls: {
                 command: 'npm run coveralls',
             },
@@ -205,6 +208,7 @@ module.exports = function (grunt) {
 
     // test tasks
     grunt.registerTask('test', [
+        'exec:tooling-test',
         'test:node',
         'test:typescript',
         'test:typescript-3.1',
