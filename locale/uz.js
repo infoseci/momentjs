@@ -9,9 +9,14 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
-    var uz = moment.defineLocale('uz', {
+    var uz = moment__default["default"].defineLocale('uz', {
         months: 'январ_феврал_март_апрел_май_июн_июл_август_сентябр_октябр_ноябр_декабр'.split(
             '_'
         ),
@@ -59,4 +64,5 @@
 
     return uz;
 
+    
 })));

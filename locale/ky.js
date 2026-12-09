@@ -9,6 +9,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var suffixes = {
@@ -34,7 +39,7 @@
         100: '-чү',
     };
 
-    var ky = moment.defineLocale('ky', {
+    var ky = moment__default["default"].defineLocale('ky', {
         months: 'январь_февраль_март_апрель_май_июнь_июль_август_сентябрь_октябрь_ноябрь_декабрь'.split(
             '_'
         ),
@@ -92,4 +97,5 @@
 
     return ky;
 
+    
 })));

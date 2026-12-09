@@ -11,6 +11,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var symbolMap = {
@@ -125,7 +130,7 @@
             'ديسمبر',
         ];
 
-    var ar = moment.defineLocale('ar', {
+    var ar = moment__default["default"].defineLocale('ar', {
         months: months,
         monthsShort: months,
         weekdays: 'الأحد_الإثنين_الثلاثاء_الأربعاء_الخميس_الجمعة_السبت'.split('_'),
@@ -197,4 +202,5 @@
 
     return ar;
 
+    
 })));

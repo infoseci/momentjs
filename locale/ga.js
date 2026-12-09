@@ -9,6 +9,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var months = [
@@ -51,7 +56,7 @@
         weekdaysShort = ['Domh', 'Luan', 'Máirt', 'Céad', 'Déar', 'Aoine', 'Sath'],
         weekdaysMin = ['Do', 'Lu', 'Má', 'Cé', 'Dé', 'A', 'Sa'];
 
-    var ga = moment.defineLocale('ga', {
+    var ga = moment__default["default"].defineLocale('ga', {
         months: months,
         monthsShort: monthsShort,
         monthsParseExact: true,
@@ -103,4 +108,5 @@
 
     return ga;
 
+    
 })));

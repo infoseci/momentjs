@@ -9,6 +9,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var symbolMap = {
@@ -50,7 +55,7 @@
             'كانونی یەکەم',
         ];
 
-    var ku = moment.defineLocale('ku', {
+    var ku = moment__default["default"].defineLocale('ku', {
         months: months,
         monthsShort: months,
         weekdays:
@@ -126,4 +131,5 @@
 
     return ku;
 
+    
 })));

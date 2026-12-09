@@ -5,9 +5,14 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
-    moment.defineLocale('af', {
+    moment__default["default"].defineLocale('af', {
         months: 'Januarie_Februarie_Maart_April_Mei_Junie_Julie_Augustus_September_Oktober_November_Desember'.split(
             '_'
         ),
@@ -75,7 +80,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('al', {
+    moment__default["default"].defineLocale('al', {
         months: 'Janar_Shkurt_Mars_Prill_Maj_Qershor_Korrik_Gusht_Shtator_Tetor_Nëntor_Dhjetor'.split(
             '_'
         ),
@@ -135,7 +140,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('am', {
+    moment__default["default"].defineLocale('am', {
         months: {
             format: 'հունվարի_փետրվարի_մարտի_ապրիլի_մայիսի_հունիսի_հուլիսի_օգոստոսի_սեպտեմբերի_հոկտեմբերի_նոյեմբերի_դեկտեմբերի'.split(
                 '_'
@@ -226,7 +231,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ar-kw', {
+    moment__default["default"].defineLocale('ar-kw', {
         months: 'يناير_فبراير_مارس_أبريل_ماي_يونيو_يوليوز_غشت_شتنبر_أكتوبر_نونبر_دجنبر'.split(
             '_'
         ),
@@ -278,7 +283,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap = {
+    var symbolMap$h = {
             1: '1',
             2: '2',
             3: '3',
@@ -290,7 +295,7 @@
             9: '9',
             0: '0',
         },
-        pluralForm = function (n) {
+        pluralForm$2 = function (n) {
             return n === 0
                 ? 0
                 : n === 1
@@ -303,7 +308,7 @@
                         ? 4
                         : 5;
         },
-        plurals = {
+        plurals$2 = {
             s: [
                 'أقل من ثانية',
                 'ثانية واحدة',
@@ -353,17 +358,17 @@
                 '%d عام',
             ],
         },
-        pluralize = function (u) {
+        pluralize$2 = function (u) {
             return function (number, withoutSuffix, string, isFuture) {
-                var f = pluralForm(number),
-                    str = plurals[u][pluralForm(number)];
+                var f = pluralForm$2(number),
+                    str = plurals$2[u][pluralForm$2(number)];
                 if (f === 2) {
                     str = str[withoutSuffix ? 0 : 1];
                 }
                 return str.replace(/%d/i, number);
             };
         },
-        months = [
+        months$a = [
             'يناير',
             'فبراير',
             'مارس',
@@ -378,9 +383,9 @@
             'ديسمبر',
         ];
 
-    moment.defineLocale('ar-ly', {
-        months: months,
-        monthsShort: months,
+    moment__default["default"].defineLocale('ar-ly', {
+        months: months$a,
+        monthsShort: months$a,
         weekdays: 'الأحد_الإثنين_الثلاثاء_الأربعاء_الخميس_الجمعة_السبت'.split('_'),
         weekdaysShort: 'أحد_إثنين_ثلاثاء_أربعاء_خميس_جمعة_سبت'.split('_'),
         weekdaysMin: 'ح_ن_ث_ر_خ_ج_س'.split('_'),
@@ -415,18 +420,18 @@
         relativeTime: {
             future: 'بعد %s',
             past: 'منذ %s',
-            s: pluralize('s'),
-            ss: pluralize('s'),
-            m: pluralize('m'),
-            mm: pluralize('m'),
-            h: pluralize('h'),
-            hh: pluralize('h'),
-            d: pluralize('d'),
-            dd: pluralize('d'),
-            M: pluralize('M'),
-            MM: pluralize('M'),
-            y: pluralize('y'),
-            yy: pluralize('y'),
+            s: pluralize$2('s'),
+            ss: pluralize$2('s'),
+            m: pluralize$2('m'),
+            mm: pluralize$2('m'),
+            h: pluralize$2('h'),
+            hh: pluralize$2('h'),
+            d: pluralize$2('d'),
+            dd: pluralize$2('d'),
+            M: pluralize$2('M'),
+            MM: pluralize$2('M'),
+            y: pluralize$2('y'),
+            yy: pluralize$2('y'),
         },
         preparse: function (string) {
             return string.replace(/،/g, ',');
@@ -434,7 +439,7 @@
         postformat: function (string) {
             return string
                 .replace(/\d/g, function (match) {
-                    return symbolMap[match];
+                    return symbolMap$h[match];
                 })
                 .replace(/,/g, '،');
         },
@@ -446,7 +451,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ar-ma', {
+    moment__default["default"].defineLocale('ar-ma', {
         months: 'يناير_فبراير_مارس_أبريل_ماي_يونيو_يوليوز_غشت_شتنبر_أكتوبر_نونبر_دجنبر'.split(
             '_'
         ),
@@ -498,7 +503,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$1 = {
+    var symbolMap$g = {
             1: '١',
             2: '٢',
             3: '٣',
@@ -510,7 +515,7 @@
             9: '٩',
             0: '٠',
         },
-        numberMap = {
+        numberMap$g = {
             '١': '1',
             '٢': '2',
             '٣': '3',
@@ -523,7 +528,7 @@
             '٠': '0',
         };
 
-    moment.defineLocale('ar-ps', {
+    moment__default["default"].defineLocale('ar-ps', {
         months: 'كانون الثاني_شباط_آذار_نيسان_أيّار_حزيران_تمّوز_آب_أيلول_تشري الأوّل_تشرين الثاني_كانون الأوّل'.split(
             '_'
         ),
@@ -579,13 +584,13 @@
         preparse: function (string) {
             return string
                 .replace(/[٣٤٥٦٧٨٩٠]/g, function (match) {
-                    return numberMap[match];
+                    return numberMap$g[match];
                 })
                 .split('') // reversed since negative lookbehind not supported everywhere
                 .reverse()
                 .join('')
                 .replace(/[١٢](?![\u062a\u0643])/g, function (match) {
-                    return numberMap[match];
+                    return numberMap$g[match];
                 })
                 .split('')
                 .reverse()
@@ -595,7 +600,7 @@
         postformat: function (string) {
             return string
                 .replace(/\d/g, function (match) {
-                    return symbolMap$1[match];
+                    return symbolMap$g[match];
                 })
                 .replace(/,/g, '،');
         },
@@ -607,7 +612,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$2 = {
+    var symbolMap$f = {
             1: '١',
             2: '٢',
             3: '٣',
@@ -619,7 +624,7 @@
             9: '٩',
             0: '٠',
         },
-        numberMap$1 = {
+        numberMap$f = {
             '١': '1',
             '٢': '2',
             '٣': '3',
@@ -632,7 +637,7 @@
             '٠': '0',
         };
 
-    moment.defineLocale('ar-sa', {
+    moment__default["default"].defineLocale('ar-sa', {
         months: 'يناير_فبراير_مارس_أبريل_مايو_يونيو_يوليو_أغسطس_سبتمبر_أكتوبر_نوفمبر_ديسمبر'.split(
             '_'
         ),
@@ -690,14 +695,14 @@
         preparse: function (string) {
             return string
                 .replace(/[١٢٣٤٥٦٧٨٩٠]/g, function (match) {
-                    return numberMap$1[match];
+                    return numberMap$f[match];
                 })
                 .replace(/،/g, ',');
         },
         postformat: function (string) {
             return string
                 .replace(/\d/g, function (match) {
-                    return symbolMap$2[match];
+                    return symbolMap$f[match];
                 })
                 .replace(/,/g, '،');
         },
@@ -709,7 +714,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ar-tn', {
+    moment__default["default"].defineLocale('ar-tn', {
         months: 'جانفي_فيفري_مارس_أفريل_ماي_جوان_جويلية_أوت_سبتمبر_أكتوبر_نوفمبر_ديسمبر'.split(
             '_'
         ),
@@ -761,7 +766,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$3 = {
+    var symbolMap$e = {
             1: '١',
             2: '٢',
             3: '٣',
@@ -773,7 +778,7 @@
             9: '٩',
             0: '٠',
         },
-        numberMap$2 = {
+        numberMap$e = {
             '١': '1',
             '٢': '2',
             '٣': '3',
@@ -858,7 +863,7 @@
                 return str.replace(/%d/i, number);
             };
         },
-        months$1 = [
+        months$9 = [
             'يناير',
             'فبراير',
             'مارس',
@@ -873,9 +878,9 @@
             'ديسمبر',
         ];
 
-    moment.defineLocale('ar', {
-        months: months$1,
-        monthsShort: months$1,
+    moment__default["default"].defineLocale('ar', {
+        months: months$9,
+        monthsShort: months$9,
         weekdays: 'الأحد_الإثنين_الثلاثاء_الأربعاء_الخميس_الجمعة_السبت'.split('_'),
         weekdaysShort: 'أحد_إثنين_ثلاثاء_أربعاء_خميس_جمعة_سبت'.split('_'),
         weekdaysMin: 'ح_ن_ث_ر_خ_ج_س'.split('_'),
@@ -926,14 +931,14 @@
         preparse: function (string) {
             return string
                 .replace(/[١٢٣٤٥٦٧٨٩٠]/g, function (match) {
-                    return numberMap$2[match];
+                    return numberMap$e[match];
                 })
                 .replace(/،/g, ',');
         },
         postformat: function (string) {
             return string
                 .replace(/\d/g, function (match) {
-                    return symbolMap$3[match];
+                    return symbolMap$e[match];
                 })
                 .replace(/,/g, '،');
         },
@@ -945,7 +950,7 @@
 
     //! moment.js locale configuration
 
-    function processRelativeTime(number, withoutSuffix, key, isFuture) {
+    function processRelativeTime$a(number, withoutSuffix, key, isFuture) {
         var format = {
             m: ['eine Minute', 'einer Minute'],
             h: ['eine Stunde', 'einer Stunde'],
@@ -960,7 +965,7 @@
         return withoutSuffix ? format[key][0] : format[key][1];
     }
 
-    moment.defineLocale('at', {
+    moment__default["default"].defineLocale('at', {
         months: 'Jänner_Februar_März_April_Mai_Juni_Juli_August_September_Oktober_November_Dezember'.split(
             '_'
         ),
@@ -995,18 +1000,18 @@
             past: 'vor %s',
             s: 'ein paar Sekunden',
             ss: '%d Sekunden',
-            m: processRelativeTime,
+            m: processRelativeTime$a,
             mm: '%d Minuten',
-            h: processRelativeTime,
+            h: processRelativeTime$a,
             hh: '%d Stunden',
-            d: processRelativeTime,
-            dd: processRelativeTime,
-            w: processRelativeTime,
+            d: processRelativeTime$a,
+            dd: processRelativeTime$a,
+            w: processRelativeTime$a,
             ww: '%d Wochen',
-            M: processRelativeTime,
-            MM: processRelativeTime,
-            y: processRelativeTime,
-            yy: processRelativeTime,
+            M: processRelativeTime$a,
+            MM: processRelativeTime$a,
+            y: processRelativeTime$a,
+            yy: processRelativeTime$a,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -1018,7 +1023,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('au', {
+    moment__default["default"].defineLocale('au', {
         months: 'January_February_March_April_May_June_July_August_September_October_November_December'.split(
             '_'
         ),
@@ -1083,7 +1088,7 @@
 
     //! moment.js locale configuration
 
-    var suffixes = {
+    var suffixes$5 = {
         1: '-inci',
         5: '-inci',
         8: '-inci',
@@ -1104,7 +1109,7 @@
         90: '-ıncı',
     };
 
-    moment.defineLocale('az', {
+    moment__default["default"].defineLocale('az', {
         months: 'yanvar_fevral_mart_aprel_may_iyun_iyul_avqust_sentyabr_oktyabr_noyabr_dekabr'.split(
             '_'
         ),
@@ -1172,7 +1177,7 @@
             var a = number % 10,
                 b = (number % 100) - a,
                 c = number >= 100 ? 100 : null;
-            return number + (suffixes[a] || suffixes[b] || suffixes[c]);
+            return number + (suffixes$5[a] || suffixes$5[b] || suffixes$5[c]);
         },
         week: {
             dow: 1, // Monday is the first day of the week.
@@ -1182,7 +1187,7 @@
 
     //! moment.js locale configuration
 
-    function processRelativeTime$1(number, withoutSuffix, key, isFuture) {
+    function processRelativeTime$9(number, withoutSuffix, key, isFuture) {
         switch (key) {
             case 'm':
                 return withoutSuffix
@@ -1193,7 +1198,7 @@
         }
     }
 
-    function translate(number, withoutSuffix, key) {
+    function translate$a(number, withoutSuffix, key) {
         var result = number + ' ';
         switch (key) {
             case 'ss':
@@ -1253,7 +1258,7 @@
         }
     }
 
-    moment.defineLocale('ba', {
+    moment__default["default"].defineLocale('ba', {
         months: 'januar_februar_mart_april_maj_juni_juli_august_septembar_oktobar_novembar_decembar'.split(
             '_'
         ),
@@ -1315,17 +1320,17 @@
             future: 'za %s',
             past: 'prije %s',
             s: 'par sekundi',
-            ss: translate,
-            m: processRelativeTime$1,
-            mm: translate,
-            h: translate,
-            hh: translate,
+            ss: translate$a,
+            m: processRelativeTime$9,
+            mm: translate$a,
+            h: translate$a,
+            hh: translate$a,
             d: 'dan',
-            dd: translate,
+            dd: translate$a,
             M: 'mjesec',
-            MM: translate,
+            MM: translate$a,
             y: 'godinu',
-            yy: translate,
+            yy: translate$a,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -1337,7 +1342,7 @@
 
     //! moment.js locale configuration
 
-    function plural(word, num) {
+    function plural$6(word, num) {
         var forms = word.split('_');
         return num % 10 === 1 && num % 100 !== 11
             ? forms[0]
@@ -1345,7 +1350,7 @@
               ? forms[1]
               : forms[2];
     }
-    function relativeTimeWithPlural(number, withoutSuffix, key) {
+    function relativeTimeWithPlural$4(number, withoutSuffix, key) {
         var format = {
             ss: withoutSuffix ? 'секунда_секунды_секунд' : 'секунду_секунды_секунд',
             mm: withoutSuffix ? 'хвіліна_хвіліны_хвілін' : 'хвіліну_хвіліны_хвілін',
@@ -1359,11 +1364,11 @@
         } else if (key === 'h') {
             return withoutSuffix ? 'гадзіна' : 'гадзіну';
         } else {
-            return number + ' ' + plural(format[key], +number);
+            return number + ' ' + plural$6(format[key], +number);
         }
     }
 
-    moment.defineLocale('be', {
+    moment__default["default"].defineLocale('be', {
         months: {
             format: 'студзеня_лютага_сакавіка_красавіка_траўня_чэрвеня_ліпеня_жніўня_верасня_кастрычніка_лістапада_снежня'.split(
                 '_'
@@ -1421,16 +1426,16 @@
             future: 'праз %s',
             past: '%s таму',
             s: 'некалькі секунд',
-            m: relativeTimeWithPlural,
-            mm: relativeTimeWithPlural,
-            h: relativeTimeWithPlural,
-            hh: relativeTimeWithPlural,
+            m: relativeTimeWithPlural$4,
+            mm: relativeTimeWithPlural$4,
+            h: relativeTimeWithPlural$4,
+            hh: relativeTimeWithPlural$4,
             d: 'дзень',
-            dd: relativeTimeWithPlural,
+            dd: relativeTimeWithPlural$4,
             M: 'месяц',
-            MM: relativeTimeWithPlural,
+            MM: relativeTimeWithPlural$4,
             y: 'год',
-            yy: relativeTimeWithPlural,
+            yy: relativeTimeWithPlural$4,
         },
         meridiemParse: /ночы|раніцы|дня|вечара/,
         isPM: function (input) {
@@ -1474,7 +1479,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('bg', {
+    moment__default["default"].defineLocale('bg', {
         months: 'януари_февруари_март_април_май_юни_юли_август_септември_октомври_ноември_декември'.split(
             '_'
         ),
@@ -1558,7 +1563,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('bm', {
+    moment__default["default"].defineLocale('bm', {
         months: 'Zanwuyekalo_Fewuruyekalo_Marisikalo_Awirilikalo_Mɛkalo_Zuwɛnkalo_Zuluyekalo_Utikalo_Sɛtanburukalo_ɔkutɔburukalo_Nowanburukalo_Desanburukalo'.split(
             '_'
         ),
@@ -1606,7 +1611,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$4 = {
+    var symbolMap$d = {
             1: '১',
             2: '২',
             3: '৩',
@@ -1618,7 +1623,7 @@
             9: '৯',
             0: '০',
         },
-        numberMap$3 = {
+        numberMap$d = {
             '১': '1',
             '২': '2',
             '৩': '3',
@@ -1631,7 +1636,7 @@
             '০': '0',
         };
 
-    moment.defineLocale('bn-bd', {
+    moment__default["default"].defineLocale('bn-bd', {
         months: 'জানুয়ারি_ফেব্রুয়ারি_মার্চ_এপ্রিল_মে_জুন_জুলাই_আগস্ট_সেপ্টেম্বর_অক্টোবর_নভেম্বর_ডিসেম্বর'.split(
             '_'
         ),
@@ -1678,12 +1683,12 @@
         },
         preparse: function (string) {
             return string.replace(/[১২৩৪৫৬৭৮৯০]/g, function (match) {
-                return numberMap$3[match];
+                return numberMap$d[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$4[match];
+                return symbolMap$d[match];
             });
         },
 
@@ -1732,7 +1737,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$5 = {
+    var symbolMap$c = {
             1: '১',
             2: '২',
             3: '৩',
@@ -1744,7 +1749,7 @@
             9: '৯',
             0: '০',
         },
-        numberMap$4 = {
+        numberMap$c = {
             '১': '1',
             '২': '2',
             '৩': '3',
@@ -1757,7 +1762,7 @@
             '০': '0',
         };
 
-    moment.defineLocale('bn', {
+    moment__default["default"].defineLocale('bn', {
         months: 'জানুয়ারি_ফেব্রুয়ারি_মার্চ_এপ্রিল_মে_জুন_জুলাই_আগস্ট_সেপ্টেম্বর_অক্টোবর_নভেম্বর_ডিসেম্বর'.split(
             '_'
         ),
@@ -1804,12 +1809,12 @@
         },
         preparse: function (string) {
             return string.replace(/[১২৩৪৫৬৭৮৯০]/g, function (match) {
-                return numberMap$4[match];
+                return numberMap$c[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$5[match];
+                return symbolMap$c[match];
             });
         },
         meridiemParse: /রাত|সকাল|দুপুর|বিকাল|রাত/,
@@ -1848,7 +1853,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$6 = {
+    var symbolMap$b = {
             1: '༡',
             2: '༢',
             3: '༣',
@@ -1860,7 +1865,7 @@
             9: '༩',
             0: '༠',
         },
-        numberMap$5 = {
+        numberMap$b = {
             '༡': '1',
             '༢': '2',
             '༣': '3',
@@ -1873,7 +1878,7 @@
             '༠': '0',
         };
 
-    moment.defineLocale('bo', {
+    moment__default["default"].defineLocale('bo', {
         months: 'ཟླ་བ་དང་པོ_ཟླ་བ་གཉིས་པ_ཟླ་བ་གསུམ་པ_ཟླ་བ་བཞི་པ_ཟླ་བ་ལྔ་པ_ཟླ་བ་དྲུག་པ_ཟླ་བ་བདུན་པ_ཟླ་བ་བརྒྱད་པ_ཟླ་བ་དགུ་པ_ཟླ་བ་བཅུ་པ_ཟླ་བ་བཅུ་གཅིག་པ_ཟླ་བ་བཅུ་གཉིས་པ'.split(
             '_'
         ),
@@ -1925,12 +1930,12 @@
         },
         preparse: function (string) {
             return string.replace(/[༡༢༣༤༥༦༧༨༩༠]/g, function (match) {
-                return numberMap$5[match];
+                return numberMap$b[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$6[match];
+                return symbolMap$b[match];
             });
         },
         meridiemParse: /མཚན་མོ|ཞོགས་ཀས|ཉིན་གུང|དགོང་དག|མཚན་མོ/,
@@ -2013,7 +2018,7 @@
         return mutationTable[text.charAt(0)] + text.substring(1);
     }
 
-    var monthsParse = [
+    var monthsParse$b = [
             /^gen/i,
             /^c[ʼ\']hwe/i,
             /^meu/i,
@@ -2027,11 +2032,11 @@
             /^du/i,
             /^ker/i,
         ],
-        monthsRegex =
+        monthsRegex$8 =
             /^(genver|c[ʼ\']hwevrer|meurzh|ebrel|mae|mezheven|gouere|eost|gwengolo|here|du|kerzu|gen|c[ʼ\']hwe|meu|ebr|mae|eve|gou|eos|gwe|her|du|ker)/i,
-        monthsStrictRegex =
+        monthsStrictRegex$1 =
             /^(genver|c[ʼ\']hwevrer|meurzh|ebrel|mae|mezheven|gouere|eost|gwengolo|here|du|kerzu)/i,
-        monthsShortStrictRegex =
+        monthsShortStrictRegex$1 =
             /^(gen|c[ʼ\']hwe|meu|ebr|mae|eve|gou|eos|gwe|her|du|ker)/i,
         fullWeekdaysParse = [
             /^sul/i,
@@ -2061,7 +2066,7 @@
             /^Sa/i,
         ];
 
-    moment.defineLocale('br', {
+    moment__default["default"].defineLocale('br', {
         months: 'Genver_Cʼhwevrer_Meurzh_Ebrel_Mae_Mezheven_Gouere_Eost_Gwengolo_Here_Du_Kerzu'.split(
             '_'
         ),
@@ -2074,13 +2079,13 @@
         shortWeekdaysParse: shortWeekdaysParse,
         minWeekdaysParse: minWeekdaysParse,
 
-        monthsRegex: monthsRegex,
-        monthsShortRegex: monthsRegex,
-        monthsStrictRegex: monthsStrictRegex,
-        monthsShortStrictRegex: monthsShortStrictRegex,
-        monthsParse: monthsParse,
-        longMonthsParse: monthsParse,
-        shortMonthsParse: monthsParse,
+        monthsRegex: monthsRegex$8,
+        monthsShortRegex: monthsRegex$8,
+        monthsStrictRegex: monthsStrictRegex$1,
+        monthsShortStrictRegex: monthsShortStrictRegex$1,
+        monthsParse: monthsParse$b,
+        longMonthsParse: monthsParse$b,
+        shortMonthsParse: monthsParse$b,
 
         longDateFormat: {
             LT: 'HH:mm',
@@ -2134,7 +2139,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ca', {
+    moment__default["default"].defineLocale('ca', {
         months: {
             standalone:
                 'gener_febrer_març_abril_maig_juny_juliol_agost_setembre_octubre_novembre_desembre'.split(
@@ -2231,7 +2236,7 @@
 
     //! moment.js locale configuration
 
-    function processRelativeTime$2(number, withoutSuffix, key, isFuture) {
+    function processRelativeTime$8(number, withoutSuffix, key, isFuture) {
         var format = {
             m: ['eine Minute', 'einer Minute'],
             h: ['eine Stunde', 'einer Stunde'],
@@ -2246,7 +2251,7 @@
         return withoutSuffix ? format[key][0] : format[key][1];
     }
 
-    moment.defineLocale('ch', {
+    moment__default["default"].defineLocale('ch', {
         months: 'Januar_Februar_März_April_Mai_Juni_Juli_August_September_Oktober_November_Dezember'.split(
             '_'
         ),
@@ -2281,18 +2286,18 @@
             past: 'vor %s',
             s: 'ein paar Sekunden',
             ss: '%d Sekunden',
-            m: processRelativeTime$2,
+            m: processRelativeTime$8,
             mm: '%d Minuten',
-            h: processRelativeTime$2,
+            h: processRelativeTime$8,
             hh: '%d Stunden',
-            d: processRelativeTime$2,
-            dd: processRelativeTime$2,
-            w: processRelativeTime$2,
+            d: processRelativeTime$8,
+            dd: processRelativeTime$8,
+            w: processRelativeTime$8,
             ww: '%d Wochen',
-            M: processRelativeTime$2,
-            MM: processRelativeTime$2,
-            y: processRelativeTime$2,
-            yy: processRelativeTime$2,
+            M: processRelativeTime$8,
+            MM: processRelativeTime$8,
+            y: processRelativeTime$8,
+            yy: processRelativeTime$8,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -2304,7 +2309,7 @@
 
     //! moment.js locale configuration
 
-    var months$2 = {
+    var months$8 = {
             standalone:
                 'leden_únor_březen_duben_květen_červen_červenec_srpen_září_říjen_listopad_prosinec'.split(
                     '_'
@@ -2314,8 +2319,8 @@
             ),
             isFormat: /DD?[o.]?(\[[^\[\]]*\]|\s)+MMMM/,
         },
-        monthsShort = 'led_úno_bře_dub_kvě_čvn_čvc_srp_zář_říj_lis_pro'.split('_'),
-        monthsParse$1 = [
+        monthsShort$7 = 'led_úno_bře_dub_kvě_čvn_čvc_srp_zář_říj_lis_pro'.split('_'),
+        monthsParse$a = [
             /^led/i,
             /^úno/i,
             /^bře/i,
@@ -2331,20 +2336,20 @@
         ],
         // NOTE: 'červen' is substring of 'červenec'; therefore 'červenec' must precede 'červen' in the regex to be fully matched.
         // Otherwise parser matches '1. červenec' as '1. červen' + 'ec'.
-        monthsRegex$1 =
+        monthsRegex$7 =
             /^(leden|únor|březen|duben|květen|červenec|července|červen|června|srpen|září|říjen|listopad|prosinec|led|úno|bře|dub|kvě|čvn|čvc|srp|zář|říj|lis|pro)/i;
 
-    function plural$1(n) {
+    function plural$5(n) {
         return n > 1 && n < 5 && ~~(n / 10) !== 1;
     }
-    function translate$1(number, withoutSuffix, key, isFuture) {
+    function translate$9(number, withoutSuffix, key, isFuture) {
         var result = number + ' ';
         switch (key) {
             case 's': // a few seconds / in a few seconds / a few seconds ago
                 return withoutSuffix || isFuture ? 'pár sekund' : 'pár sekundami';
             case 'ss': // 9 seconds / in 9 seconds / 9 seconds ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$1(number) ? 'sekundy' : 'sekund');
+                    return result + (plural$5(number) ? 'sekundy' : 'sekund');
                 } else {
                     return result + 'sekundami';
                 }
@@ -2352,7 +2357,7 @@
                 return withoutSuffix ? 'minuta' : isFuture ? 'minutu' : 'minutou';
             case 'mm': // 9 minutes / in 9 minutes / 9 minutes ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$1(number) ? 'minuty' : 'minut');
+                    return result + (plural$5(number) ? 'minuty' : 'minut');
                 } else {
                     return result + 'minutami';
                 }
@@ -2360,7 +2365,7 @@
                 return withoutSuffix ? 'hodina' : isFuture ? 'hodinu' : 'hodinou';
             case 'hh': // 9 hours / in 9 hours / 9 hours ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$1(number) ? 'hodiny' : 'hodin');
+                    return result + (plural$5(number) ? 'hodiny' : 'hodin');
                 } else {
                     return result + 'hodinami';
                 }
@@ -2368,7 +2373,7 @@
                 return withoutSuffix || isFuture ? 'den' : 'dnem';
             case 'dd': // 9 days / in 9 days / 9 days ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$1(number) ? 'dny' : 'dní');
+                    return result + (plural$5(number) ? 'dny' : 'dní');
                 } else {
                     return result + 'dny';
                 }
@@ -2376,7 +2381,7 @@
                 return withoutSuffix || isFuture ? 'měsíc' : 'měsícem';
             case 'MM': // 9 months / in 9 months / 9 months ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$1(number) ? 'měsíce' : 'měsíců');
+                    return result + (plural$5(number) ? 'měsíce' : 'měsíců');
                 } else {
                     return result + 'měsíci';
                 }
@@ -2384,27 +2389,27 @@
                 return withoutSuffix || isFuture ? 'rok' : 'rokem';
             case 'yy': // 9 years / in 9 years / 9 years ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$1(number) ? 'roky' : 'let');
+                    return result + (plural$5(number) ? 'roky' : 'let');
                 } else {
                     return result + 'lety';
                 }
         }
     }
 
-    moment.defineLocale('cs', {
-        months: months$2,
-        monthsShort: monthsShort,
-        monthsRegex: monthsRegex$1,
-        monthsShortRegex: monthsRegex$1,
+    moment__default["default"].defineLocale('cs', {
+        months: months$8,
+        monthsShort: monthsShort$7,
+        monthsRegex: monthsRegex$7,
+        monthsShortRegex: monthsRegex$7,
         // NOTE: 'červen' is substring of 'červenec'; therefore 'červenec' must precede 'červen' in the regex to be fully matched.
         // Otherwise parser matches '1. červenec' as '1. červen' + 'ec'.
         monthsStrictRegex:
             /^(leden|ledna|února|únor|březen|března|duben|dubna|květen|května|červenec|července|červen|června|srpen|srpna|září|říjen|října|listopadu|listopad|prosinec|prosince)/i,
         monthsShortStrictRegex:
             /^(led|úno|bře|dub|kvě|čvn|čvc|srp|zář|říj|lis|pro)/i,
-        monthsParse: monthsParse$1,
-        longMonthsParse: monthsParse$1,
-        shortMonthsParse: monthsParse$1,
+        monthsParse: monthsParse$a,
+        longMonthsParse: monthsParse$a,
+        shortMonthsParse: monthsParse$a,
         weekdays: 'neděle_pondělí_úterý_středa_čtvrtek_pátek_sobota'.split('_'),
         weekdaysShort: 'ne_po_út_st_čt_pá_so'.split('_'),
         weekdaysMin: 'ne_po_út_st_čt_pá_so'.split('_'),
@@ -2459,18 +2464,18 @@
         relativeTime: {
             future: 'za %s',
             past: 'před %s',
-            s: translate$1,
-            ss: translate$1,
-            m: translate$1,
-            mm: translate$1,
-            h: translate$1,
-            hh: translate$1,
-            d: translate$1,
-            dd: translate$1,
-            M: translate$1,
-            MM: translate$1,
-            y: translate$1,
-            yy: translate$1,
+            s: translate$9,
+            ss: translate$9,
+            m: translate$9,
+            mm: translate$9,
+            h: translate$9,
+            hh: translate$9,
+            d: translate$9,
+            dd: translate$9,
+            M: translate$9,
+            MM: translate$9,
+            y: translate$9,
+            yy: translate$9,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -2482,7 +2487,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('cv', {
+    moment__default["default"].defineLocale('cv', {
         months: 'кӑрлач_нарӑс_пуш_ака_май_ҫӗртме_утӑ_ҫурла_авӑн_юпа_чӳк_раштав'.split(
             '_'
         ),
@@ -2542,7 +2547,7 @@
 
     //! moment.js locale configuration
 
-    function processRelativeTime$3(number, withoutSuffix, key, isFuture) {
+    function processRelativeTime$7(number, withoutSuffix, key, isFuture) {
         var format = {
             m: ['eine Minute', 'einer Minute'],
             h: ['eine Stunde', 'einer Stunde'],
@@ -2557,7 +2562,7 @@
         return withoutSuffix ? format[key][0] : format[key][1];
     }
 
-    moment.defineLocale('de', {
+    moment__default["default"].defineLocale('de', {
         months: 'Januar_Februar_März_April_Mai_Juni_Juli_August_September_Oktober_November_Dezember'.split(
             '_'
         ),
@@ -2592,18 +2597,18 @@
             past: 'vor %s',
             s: 'ein paar Sekunden',
             ss: '%d Sekunden',
-            m: processRelativeTime$3,
+            m: processRelativeTime$7,
             mm: '%d Minuten',
-            h: processRelativeTime$3,
+            h: processRelativeTime$7,
             hh: '%d Stunden',
-            d: processRelativeTime$3,
-            dd: processRelativeTime$3,
-            w: processRelativeTime$3,
+            d: processRelativeTime$7,
+            dd: processRelativeTime$7,
+            w: processRelativeTime$7,
             ww: '%d Wochen',
-            M: processRelativeTime$3,
-            MM: processRelativeTime$3,
-            y: processRelativeTime$3,
-            yy: processRelativeTime$3,
+            M: processRelativeTime$7,
+            MM: processRelativeTime$7,
+            y: processRelativeTime$7,
+            yy: processRelativeTime$7,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -2615,7 +2620,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('dk', {
+    moment__default["default"].defineLocale('dk', {
         months: 'januar_februar_marts_april_maj_juni_juli_august_september_oktober_november_december'.split(
             '_'
         ),
@@ -2665,7 +2670,7 @@
 
     //! moment.js locale configuration
 
-    var months$3 = [
+    var months$7 = [
             'ޖެނުއަރީ',
             'ފެބްރުއަރީ',
             'މާރިޗު',
@@ -2679,7 +2684,7 @@
             'ނޮވެމްބަރު',
             'ޑިސެމްބަރު',
         ],
-        weekdays = [
+        weekdays$2 = [
             'އާދިއްތަ',
             'ހޯމަ',
             'އަންގާރަ',
@@ -2689,11 +2694,11 @@
             'ހޮނިހިރު',
         ];
 
-    moment.defineLocale('dv', {
-        months: months$3,
-        monthsShort: months$3,
-        weekdays: weekdays,
-        weekdaysShort: weekdays,
+    moment__default["default"].defineLocale('dv', {
+        months: months$7,
+        monthsShort: months$7,
+        weekdays: weekdays$2,
+        weekdaysShort: weekdays$2,
         weekdaysMin: 'އާދި_ހޯމަ_އަން_ބުދަ_ބުރާ_ހުކު_ހޮނި'.split('_'),
         longDateFormat: {
             LT: 'HH:mm',
@@ -2752,7 +2757,7 @@
 
     //! moment.js locale configuration
 
-    var pluralForm$2 = function (n) {
+    var pluralForm = function (n) {
             return n === 0
                 ? 0
                 : n === 1
@@ -2765,7 +2770,7 @@
                         ? 4
                         : 5;
         },
-        plurals$2 = {
+        plurals = {
             s: [
                 'أقل من ثانية',
                 'ثانية واحدة',
@@ -2815,17 +2820,17 @@
                 '%d عام',
             ],
         },
-        pluralize$2 = function (u) {
+        pluralize = function (u) {
             return function (number, withoutSuffix, string, isFuture) {
-                var f = pluralForm$2(number),
-                    str = plurals$2[u][pluralForm$2(number)];
+                var f = pluralForm(number),
+                    str = plurals[u][pluralForm(number)];
                 if (f === 2) {
                     str = str[withoutSuffix ? 0 : 1];
                 }
                 return str.replace(/%d/i, number);
             };
         },
-        months$4 = [
+        months$6 = [
             'جانفي',
             'فيفري',
             'مارس',
@@ -2840,9 +2845,9 @@
             'ديسمبر',
         ];
 
-    moment.defineLocale('dz', {
-        months: months$4,
-        monthsShort: months$4,
+    moment__default["default"].defineLocale('dz', {
+        months: months$6,
+        monthsShort: months$6,
         weekdays: 'الأحد_الإثنين_الثلاثاء_الأربعاء_الخميس_الجمعة_السبت'.split('_'),
         weekdaysShort: 'أحد_إثنين_ثلاثاء_أربعاء_خميس_جمعة_سبت'.split('_'),
         weekdaysMin: 'ح_ن_ث_ر_خ_ج_س'.split('_'),
@@ -2877,18 +2882,18 @@
         relativeTime: {
             future: 'بعد %s',
             past: 'منذ %s',
-            s: pluralize$2('s'),
-            ss: pluralize$2('s'),
-            m: pluralize$2('m'),
-            mm: pluralize$2('m'),
-            h: pluralize$2('h'),
-            hh: pluralize$2('h'),
-            d: pluralize$2('d'),
-            dd: pluralize$2('d'),
-            M: pluralize$2('M'),
-            MM: pluralize$2('M'),
-            y: pluralize$2('y'),
-            yy: pluralize$2('y'),
+            s: pluralize('s'),
+            ss: pluralize('s'),
+            m: pluralize('m'),
+            mm: pluralize('m'),
+            h: pluralize('h'),
+            hh: pluralize('h'),
+            d: pluralize('d'),
+            dd: pluralize('d'),
+            M: pluralize('M'),
+            MM: pluralize('M'),
+            y: pluralize('y'),
+            yy: pluralize('y'),
         },
         postformat: function (string) {
             return string.replace(/,/g, '،');
@@ -2901,7 +2906,7 @@
 
     //! moment.js locale configuration
 
-    function processRelativeTime$4(number, withoutSuffix, key, isFuture) {
+    function processRelativeTime$6(number, withoutSuffix, key, isFuture) {
         var format = {
             s: ['mõne sekundi', 'mõni sekund', 'paar sekundit'],
             ss: [number + 'sekundi', number + 'sekundit'],
@@ -2921,7 +2926,7 @@
         return isFuture ? format[key][0] : format[key][1];
     }
 
-    moment.defineLocale('ee', {
+    moment__default["default"].defineLocale('ee', {
         months: 'jaanuar_veebruar_märts_aprill_mai_juuni_juuli_august_september_oktoober_november_detsember'.split(
             '_'
         ),
@@ -2952,18 +2957,18 @@
         relativeTime: {
             future: '%s pärast',
             past: '%s tagasi',
-            s: processRelativeTime$4,
-            ss: processRelativeTime$4,
-            m: processRelativeTime$4,
-            mm: processRelativeTime$4,
-            h: processRelativeTime$4,
-            hh: processRelativeTime$4,
-            d: processRelativeTime$4,
+            s: processRelativeTime$6,
+            ss: processRelativeTime$6,
+            m: processRelativeTime$6,
+            mm: processRelativeTime$6,
+            h: processRelativeTime$6,
+            hh: processRelativeTime$6,
+            d: processRelativeTime$6,
             dd: '%d päeva',
-            M: processRelativeTime$4,
-            MM: processRelativeTime$4,
-            y: processRelativeTime$4,
-            yy: processRelativeTime$4,
+            M: processRelativeTime$6,
+            MM: processRelativeTime$6,
+            y: processRelativeTime$6,
+            yy: processRelativeTime$6,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -2975,7 +2980,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('en-ca', {
+    moment__default["default"].defineLocale('en-ca', {
         months: 'January_February_March_April_May_June_July_August_September_October_November_December'.split(
             '_'
         ),
@@ -3036,7 +3041,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('en-gb', {
+    moment__default["default"].defineLocale('en-gb', {
         months: 'January_February_March_April_May_June_July_August_September_October_November_December'.split(
             '_'
         ),
@@ -3101,7 +3106,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('en-ie', {
+    moment__default["default"].defineLocale('en-ie', {
         months: 'January_February_March_April_May_June_July_August_September_October_November_December'.split(
             '_'
         ),
@@ -3166,7 +3171,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('en-il', {
+    moment__default["default"].defineLocale('en-il', {
         months: 'January_February_March_April_May_June_July_August_September_October_November_December'.split(
             '_'
         ),
@@ -3227,7 +3232,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('en-in', {
+    moment__default["default"].defineLocale('en-in', {
         months: 'January_February_March_April_May_June_July_August_September_October_November_December'.split(
             '_'
         ),
@@ -3292,7 +3297,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('en-nz', {
+    moment__default["default"].defineLocale('en-nz', {
         months: 'January_February_March_April_May_June_July_August_September_October_November_December'.split(
             '_'
         ),
@@ -3357,7 +3362,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('en-sg', {
+    moment__default["default"].defineLocale('en-sg', {
         months: 'January_February_March_April_May_June_July_August_September_October_November_December'.split(
             '_'
         ),
@@ -3422,7 +3427,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('eo', {
+    moment__default["default"].defineLocale('eo', {
         months: 'januaro_februaro_marto_aprilo_majo_junio_julio_aŭgusto_septembro_oktobro_novembro_decembro'.split(
             '_'
         ),
@@ -3484,12 +3489,12 @@
 
     //! moment.js locale configuration
 
-    var monthsShortDot =
+    var monthsShortDot$3 =
             'ene._feb._mar._abr._may._jun._jul._ago._sep._oct._nov._dic.'.split(
                 '_'
             ),
-        monthsShort$1 = 'ene_feb_mar_abr_may_jun_jul_ago_sep_oct_nov_dic'.split('_'),
-        monthsParse$2 = [
+        monthsShort$6 = 'ene_feb_mar_abr_may_jun_jul_ago_sep_oct_nov_dic'.split('_'),
+        monthsParse$9 = [
             /^ene/i,
             /^feb/i,
             /^mar/i,
@@ -3503,31 +3508,31 @@
             /^nov/i,
             /^dic/i,
         ],
-        monthsRegex$2 =
+        monthsRegex$6 =
             /^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|ene\.?|feb\.?|mar\.?|abr\.?|may\.?|jun\.?|jul\.?|ago\.?|sep\.?|oct\.?|nov\.?|dic\.?)/i;
 
-    moment.defineLocale('es-do', {
+    moment__default["default"].defineLocale('es-do', {
         months: 'enero_febrero_marzo_abril_mayo_junio_julio_agosto_septiembre_octubre_noviembre_diciembre'.split(
             '_'
         ),
         monthsShort: function (m, format) {
             if (!m) {
-                return monthsShortDot;
+                return monthsShortDot$3;
             } else if (/-MMM-/.test(format)) {
-                return monthsShort$1[m.month()];
+                return monthsShort$6[m.month()];
             } else {
-                return monthsShortDot[m.month()];
+                return monthsShortDot$3[m.month()];
             }
         },
-        monthsRegex: monthsRegex$2,
-        monthsShortRegex: monthsRegex$2,
+        monthsRegex: monthsRegex$6,
+        monthsShortRegex: monthsRegex$6,
         monthsStrictRegex:
             /^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)/i,
         monthsShortStrictRegex:
             /^(ene\.?|feb\.?|mar\.?|abr\.?|may\.?|jun\.?|jul\.?|ago\.?|sep\.?|oct\.?|nov\.?|dic\.?)/i,
-        monthsParse: monthsParse$2,
-        longMonthsParse: monthsParse$2,
-        shortMonthsParse: monthsParse$2,
+        monthsParse: monthsParse$9,
+        longMonthsParse: monthsParse$9,
+        shortMonthsParse: monthsParse$9,
         weekdays: 'domingo_lunes_martes_miércoles_jueves_viernes_sábado'.split('_'),
         weekdaysShort: 'dom._lun._mar._mié._jue._vie._sáb.'.split('_'),
         weekdaysMin: 'do_lu_ma_mi_ju_vi_sá'.split('_'),
@@ -3590,12 +3595,12 @@
 
     //! moment.js locale configuration
 
-    var monthsShortDot$1 =
+    var monthsShortDot$2 =
             'ene._feb._mar._abr._may._jun._jul._ago._sep._oct._nov._dic.'.split(
                 '_'
             ),
-        monthsShort$2 = 'ene_feb_mar_abr_may_jun_jul_ago_sep_oct_nov_dic'.split('_'),
-        monthsParse$3 = [
+        monthsShort$5 = 'ene_feb_mar_abr_may_jun_jul_ago_sep_oct_nov_dic'.split('_'),
+        monthsParse$8 = [
             /^ene/i,
             /^feb/i,
             /^mar/i,
@@ -3609,31 +3614,31 @@
             /^nov/i,
             /^dic/i,
         ],
-        monthsRegex$3 =
+        monthsRegex$5 =
             /^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|ene\.?|feb\.?|mar\.?|abr\.?|may\.?|jun\.?|jul\.?|ago\.?|sep\.?|oct\.?|nov\.?|dic\.?)/i;
 
-    moment.defineLocale('es-mx', {
+    moment__default["default"].defineLocale('es-mx', {
         months: 'enero_febrero_marzo_abril_mayo_junio_julio_agosto_septiembre_octubre_noviembre_diciembre'.split(
             '_'
         ),
         monthsShort: function (m, format) {
             if (!m) {
-                return monthsShortDot$1;
+                return monthsShortDot$2;
             } else if (/-MMM-/.test(format)) {
-                return monthsShort$2[m.month()];
+                return monthsShort$5[m.month()];
             } else {
-                return monthsShortDot$1[m.month()];
+                return monthsShortDot$2[m.month()];
             }
         },
-        monthsRegex: monthsRegex$3,
-        monthsShortRegex: monthsRegex$3,
+        monthsRegex: monthsRegex$5,
+        monthsShortRegex: monthsRegex$5,
         monthsStrictRegex:
             /^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)/i,
         monthsShortStrictRegex:
             /^(ene\.?|feb\.?|mar\.?|abr\.?|may\.?|jun\.?|jul\.?|ago\.?|sep\.?|oct\.?|nov\.?|dic\.?)/i,
-        monthsParse: monthsParse$3,
-        longMonthsParse: monthsParse$3,
-        shortMonthsParse: monthsParse$3,
+        monthsParse: monthsParse$8,
+        longMonthsParse: monthsParse$8,
+        shortMonthsParse: monthsParse$8,
         weekdays: 'domingo_lunes_martes_miércoles_jueves_viernes_sábado'.split('_'),
         weekdaysShort: 'dom._lun._mar._mié._jue._vie._sáb.'.split('_'),
         weekdaysMin: 'do_lu_ma_mi_ju_vi_sá'.split('_'),
@@ -3697,12 +3702,12 @@
 
     //! moment.js locale configuration
 
-    var monthsShortDot$2 =
+    var monthsShortDot$1 =
             'ene._feb._mar._abr._may._jun._jul._ago._sep._oct._nov._dic.'.split(
                 '_'
             ),
-        monthsShort$3 = 'ene_feb_mar_abr_may_jun_jul_ago_sep_oct_nov_dic'.split('_'),
-        monthsParse$4 = [
+        monthsShort$4 = 'ene_feb_mar_abr_may_jun_jul_ago_sep_oct_nov_dic'.split('_'),
+        monthsParse$7 = [
             /^ene/i,
             /^feb/i,
             /^mar/i,
@@ -3719,17 +3724,17 @@
         monthsRegex$4 =
             /^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|ene\.?|feb\.?|mar\.?|abr\.?|may\.?|jun\.?|jul\.?|ago\.?|sep\.?|oct\.?|nov\.?|dic\.?)/i;
 
-    moment.defineLocale('es-us', {
+    moment__default["default"].defineLocale('es-us', {
         months: 'enero_febrero_marzo_abril_mayo_junio_julio_agosto_septiembre_octubre_noviembre_diciembre'.split(
             '_'
         ),
         monthsShort: function (m, format) {
             if (!m) {
-                return monthsShortDot$2;
+                return monthsShortDot$1;
             } else if (/-MMM-/.test(format)) {
-                return monthsShort$3[m.month()];
+                return monthsShort$4[m.month()];
             } else {
-                return monthsShortDot$2[m.month()];
+                return monthsShortDot$1[m.month()];
             }
         },
         monthsRegex: monthsRegex$4,
@@ -3738,9 +3743,9 @@
             /^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)/i,
         monthsShortStrictRegex:
             /^(ene\.?|feb\.?|mar\.?|abr\.?|may\.?|jun\.?|jul\.?|ago\.?|sep\.?|oct\.?|nov\.?|dic\.?)/i,
-        monthsParse: monthsParse$4,
-        longMonthsParse: monthsParse$4,
-        shortMonthsParse: monthsParse$4,
+        monthsParse: monthsParse$7,
+        longMonthsParse: monthsParse$7,
+        shortMonthsParse: monthsParse$7,
         weekdays: 'domingo_lunes_martes_miércoles_jueves_viernes_sábado'.split('_'),
         weekdaysShort: 'dom._lun._mar._mié._jue._vie._sáb.'.split('_'),
         weekdaysMin: 'do_lu_ma_mi_ju_vi_sá'.split('_'),
@@ -3803,12 +3808,12 @@
 
     //! moment.js locale configuration
 
-    var monthsShortDot$3 =
+    var monthsShortDot =
             'ene._feb._mar._abr._may._jun._jul._ago._sep._oct._nov._dic.'.split(
                 '_'
             ),
-        monthsShort$4 = 'ene_feb_mar_abr_may_jun_jul_ago_sep_oct_nov_dic'.split('_'),
-        monthsParse$5 = [
+        monthsShort$3 = 'ene_feb_mar_abr_may_jun_jul_ago_sep_oct_nov_dic'.split('_'),
+        monthsParse$6 = [
             /^ene/i,
             /^feb/i,
             /^mar/i,
@@ -3822,31 +3827,31 @@
             /^nov/i,
             /^dic/i,
         ],
-        monthsRegex$5 =
+        monthsRegex$3 =
             /^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|ene\.?|feb\.?|mar\.?|abr\.?|may\.?|jun\.?|jul\.?|ago\.?|sep\.?|oct\.?|nov\.?|dic\.?)/i;
 
-    moment.defineLocale('es', {
+    moment__default["default"].defineLocale('es', {
         months: 'enero_febrero_marzo_abril_mayo_junio_julio_agosto_septiembre_octubre_noviembre_diciembre'.split(
             '_'
         ),
         monthsShort: function (m, format) {
             if (!m) {
-                return monthsShortDot$3;
+                return monthsShortDot;
             } else if (/-MMM-/.test(format)) {
-                return monthsShort$4[m.month()];
+                return monthsShort$3[m.month()];
             } else {
-                return monthsShortDot$3[m.month()];
+                return monthsShortDot[m.month()];
             }
         },
-        monthsRegex: monthsRegex$5,
-        monthsShortRegex: monthsRegex$5,
+        monthsRegex: monthsRegex$3,
+        monthsShortRegex: monthsRegex$3,
         monthsStrictRegex:
             /^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)/i,
         monthsShortStrictRegex:
             /^(ene\.?|feb\.?|mar\.?|abr\.?|may\.?|jun\.?|jul\.?|ago\.?|sep\.?|oct\.?|nov\.?|dic\.?)/i,
-        monthsParse: monthsParse$5,
-        longMonthsParse: monthsParse$5,
-        shortMonthsParse: monthsParse$5,
+        monthsParse: monthsParse$6,
+        longMonthsParse: monthsParse$6,
+        shortMonthsParse: monthsParse$6,
         weekdays: 'domingo_lunes_martes_miércoles_jueves_viernes_sábado'.split('_'),
         weekdaysShort: 'dom._lun._mar._mié._jue._vie._sáb.'.split('_'),
         weekdaysMin: 'do_lu_ma_mi_ju_vi_sá'.split('_'),
@@ -3910,7 +3915,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('eu', {
+    moment__default["default"].defineLocale('eu', {
         months: 'urtarrila_otsaila_martxoa_apirila_maiatza_ekaina_uztaila_abuztua_iraila_urria_azaroa_abendua'.split(
             '_'
         ),
@@ -3972,7 +3977,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$7 = {
+    var symbolMap$a = {
             1: '۱',
             2: '۲',
             3: '۳',
@@ -3984,7 +3989,7 @@
             9: '۹',
             0: '۰',
         },
-        numberMap$6 = {
+        numberMap$a = {
             '۱': '1',
             '۲': '2',
             '۳': '3',
@@ -3997,7 +4002,7 @@
             '۰': '0',
         };
 
-    moment.defineLocale('fa', {
+    moment__default["default"].defineLocale('fa', {
         months: 'ژانویه_فوریه_مارس_آوریل_مه_ژوئن_ژوئیه_اوت_سپتامبر_اکتبر_نوامبر_دسامبر'.split(
             '_'
         ),
@@ -4061,14 +4066,14 @@
         preparse: function (string) {
             return string
                 .replace(/[۰-۹]/g, function (match) {
-                    return numberMap$6[match];
+                    return numberMap$a[match];
                 })
                 .replace(/،/g, ',');
         },
         postformat: function (string) {
             return string
                 .replace(/\d/g, function (match) {
-                    return symbolMap$7[match];
+                    return symbolMap$a[match];
                 })
                 .replace(/,/g, '،');
         },
@@ -4098,7 +4103,7 @@
             numbersPast[8],
             numbersPast[9],
         ];
-    function translate$2(number, withoutSuffix, key, isFuture) {
+    function translate$8(number, withoutSuffix, key, isFuture) {
         var result = '';
         switch (key) {
             case 's':
@@ -4143,7 +4148,7 @@
             : number;
     }
 
-    moment.defineLocale('fi', {
+    moment__default["default"].defineLocale('fi', {
         months: 'tammikuu_helmikuu_maaliskuu_huhtikuu_toukokuu_kesäkuu_heinäkuu_elokuu_syyskuu_lokakuu_marraskuu_joulukuu'.split(
             '_'
         ),
@@ -4180,18 +4185,18 @@
         relativeTime: {
             future: '%s päästä',
             past: '%s sitten',
-            s: translate$2,
-            ss: translate$2,
-            m: translate$2,
-            mm: translate$2,
-            h: translate$2,
-            hh: translate$2,
-            d: translate$2,
-            dd: translate$2,
-            M: translate$2,
-            MM: translate$2,
-            y: translate$2,
-            yy: translate$2,
+            s: translate$8,
+            ss: translate$8,
+            m: translate$8,
+            mm: translate$8,
+            h: translate$8,
+            hh: translate$8,
+            d: translate$8,
+            dd: translate$8,
+            M: translate$8,
+            MM: translate$8,
+            y: translate$8,
+            yy: translate$8,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -4203,7 +4208,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('fil', {
+    moment__default["default"].defineLocale('fil', {
         months: 'Enero_Pebrero_Marso_Abril_Mayo_Hunyo_Hulyo_Agosto_Setyembre_Oktubre_Nobyembre_Disyembre'.split(
             '_'
         ),
@@ -4257,7 +4262,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('fo', {
+    moment__default["default"].defineLocale('fo', {
         months: 'januar_februar_mars_apríl_mai_juni_juli_august_september_oktober_november_desember'.split(
             '_'
         ),
@@ -4310,7 +4315,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('fr-ca', {
+    moment__default["default"].defineLocale('fr-ca', {
         months: 'janvier_février_mars_avril_mai_juin_juillet_août_septembre_octobre_novembre_décembre'.split(
             '_'
         ),
@@ -4377,7 +4382,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('fr-ch', {
+    moment__default["default"].defineLocale('fr-ch', {
         months: 'janvier_février_mars_avril_mai_juin_juillet_août_septembre_octobre_novembre_décembre'.split(
             '_'
         ),
@@ -4448,13 +4453,13 @@
 
     //! moment.js locale configuration
 
-    var monthsStrictRegex$1 =
+    var monthsStrictRegex =
             /^(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)/i,
-        monthsShortStrictRegex$1 =
+        monthsShortStrictRegex =
             /(janv\.?|févr\.?|mars|avr\.?|mai|juin|juil\.?|août|sept\.?|oct\.?|nov\.?|déc\.?)/i,
-        monthsRegex$6 =
+        monthsRegex$2 =
             /(janv\.?|févr\.?|mars|avr\.?|mai|juin|juil\.?|août|sept\.?|oct\.?|nov\.?|déc\.?|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)/i,
-        monthsParse$6 = [
+        monthsParse$5 = [
             /^janv/i,
             /^févr/i,
             /^mars/i,
@@ -4469,7 +4474,7 @@
             /^déc/i,
         ];
 
-    moment.defineLocale('fr', {
+    moment__default["default"].defineLocale('fr', {
         months: 'janvier_février_mars_avril_mai_juin_juillet_août_septembre_octobre_novembre_décembre'.split(
             '_'
         ),
@@ -4477,13 +4482,13 @@
             'janv._févr._mars_avr._mai_juin_juil._août_sept._oct._nov._déc.'.split(
                 '_'
             ),
-        monthsRegex: monthsRegex$6,
-        monthsShortRegex: monthsRegex$6,
-        monthsStrictRegex: monthsStrictRegex$1,
-        monthsShortStrictRegex: monthsShortStrictRegex$1,
-        monthsParse: monthsParse$6,
-        longMonthsParse: monthsParse$6,
-        shortMonthsParse: monthsParse$6,
+        monthsRegex: monthsRegex$2,
+        monthsShortRegex: monthsRegex$2,
+        monthsStrictRegex: monthsStrictRegex,
+        monthsShortStrictRegex: monthsShortStrictRegex,
+        monthsParse: monthsParse$5,
+        longMonthsParse: monthsParse$5,
+        shortMonthsParse: monthsParse$5,
         weekdays: 'dimanche_lundi_mardi_mercredi_jeudi_vendredi_samedi'.split('_'),
         weekdaysShort: 'dim._lun._mar._mer._jeu._ven._sam.'.split('_'),
         weekdaysMin: 'di_lu_ma_me_je_ve_sa'.split('_'),
@@ -4553,22 +4558,22 @@
 
     //! moment.js locale configuration
 
-    var monthsShortWithDots =
+    var monthsShortWithDots$2 =
             'jan._feb._mrt._apr._mai_jun._jul._aug._sep._okt._nov._des.'.split('_'),
-        monthsShortWithoutDots =
+        monthsShortWithoutDots$2 =
             'jan_feb_mrt_apr_mai_jun_jul_aug_sep_okt_nov_des'.split('_');
 
-    moment.defineLocale('fy', {
+    moment__default["default"].defineLocale('fy', {
         months: 'jannewaris_febrewaris_maart_april_maaie_juny_july_augustus_septimber_oktober_novimber_desimber'.split(
             '_'
         ),
         monthsShort: function (m, format) {
             if (!m) {
-                return monthsShortWithDots;
+                return monthsShortWithDots$2;
             } else if (/-MMM-/.test(format)) {
-                return monthsShortWithoutDots[m.month()];
+                return monthsShortWithoutDots$2[m.month()];
             } else {
-                return monthsShortWithDots[m.month()];
+                return monthsShortWithDots$2[m.month()];
             }
         },
         monthsParseExact: true,
@@ -4639,7 +4644,7 @@
             'Samhain',
             'Nollaig',
         ],
-        monthsShort$5 = [
+        monthsShort$2 = [
             'Ean',
             'Feabh',
             'Márt',
@@ -4662,16 +4667,16 @@
             'Dé hAoine',
             'Dé Sathairn',
         ],
-        weekdaysShort = ['Domh', 'Luan', 'Máirt', 'Céad', 'Déar', 'Aoine', 'Sath'],
-        weekdaysMin = ['Do', 'Lu', 'Má', 'Cé', 'Dé', 'A', 'Sa'];
+        weekdaysShort$1 = ['Domh', 'Luan', 'Máirt', 'Céad', 'Déar', 'Aoine', 'Sath'],
+        weekdaysMin$1 = ['Do', 'Lu', 'Má', 'Cé', 'Dé', 'A', 'Sa'];
 
-    moment.defineLocale('ga', {
+    moment__default["default"].defineLocale('ga', {
         months: months$5,
-        monthsShort: monthsShort$5,
+        monthsShort: monthsShort$2,
         monthsParseExact: true,
         weekdays: weekdays$1,
-        weekdaysShort: weekdaysShort,
-        weekdaysMin: weekdaysMin,
+        weekdaysShort: weekdaysShort$1,
+        weekdaysMin: weekdaysMin$1,
         longDateFormat: {
             LT: 'HH:mm',
             LTS: 'HH:mm:ss',
@@ -4717,7 +4722,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('gb', {
+    moment__default["default"].defineLocale('gb', {
         months: 'Ionawr_Chwefror_Mawrth_Ebrill_Mai_Mehefin_Gorffennaf_Awst_Medi_Hydref_Tachwedd_Rhagfyr'.split(
             '_'
         ),
@@ -4811,7 +4816,7 @@
 
     //! moment.js locale configuration
 
-    var months$6 = [
+    var months$4 = [
             'Am Faoilleach',
             'An Gearran',
             'Am Màrt',
@@ -4825,7 +4830,7 @@
             'An t-Samhain',
             'An Dùbhlachd',
         ],
-        monthsShort$6 = [
+        monthsShort$1 = [
             'Faoi',
             'Gear',
             'Màrt',
@@ -4839,7 +4844,7 @@
             'Samh',
             'Dùbh',
         ],
-        weekdays$2 = [
+        weekdays = [
             'Didòmhnaich',
             'Diluain',
             'Dimàirt',
@@ -4848,16 +4853,16 @@
             'Dihaoine',
             'Disathairne',
         ],
-        weekdaysShort$1 = ['Did', 'Dil', 'Dim', 'Dic', 'Dia', 'Dih', 'Dis'],
-        weekdaysMin$1 = ['Dò', 'Lu', 'Mà', 'Ci', 'Ar', 'Ha', 'Sa'];
+        weekdaysShort = ['Did', 'Dil', 'Dim', 'Dic', 'Dia', 'Dih', 'Dis'],
+        weekdaysMin = ['Dò', 'Lu', 'Mà', 'Ci', 'Ar', 'Ha', 'Sa'];
 
-    moment.defineLocale('gd', {
-        months: months$6,
-        monthsShort: monthsShort$6,
+    moment__default["default"].defineLocale('gd', {
+        months: months$4,
+        monthsShort: monthsShort$1,
         monthsParseExact: true,
-        weekdays: weekdays$2,
-        weekdaysShort: weekdaysShort$1,
-        weekdaysMin: weekdaysMin$1,
+        weekdays: weekdays,
+        weekdaysShort: weekdaysShort,
+        weekdaysMin: weekdaysMin,
         longDateFormat: {
             LT: 'HH:mm',
             LTS: 'HH:mm:ss',
@@ -4903,7 +4908,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ge', {
+    moment__default["default"].defineLocale('ge', {
         months: 'იანვარი_თებერვალი_მარტი_აპრილი_მაისი_ივნისი_ივლისი_აგვისტო_სექტემბერი_ოქტომბერი_ნოემბერი_დეკემბერი'.split(
             '_'
         ),
@@ -4992,7 +4997,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('gl', {
+    moment__default["default"].defineLocale('gl', {
         months: 'xaneiro_febreiro_marzo_abril_maio_xuño_xullo_agosto_setembro_outubro_novembro_decembro'.split(
             '_'
         ),
@@ -5082,7 +5087,7 @@
         return isFuture ? format[key][0] : format[key][1];
     }
 
-    moment.defineLocale('gom-deva', {
+    moment__default["default"].defineLocale('gom-deva', {
         months: {
             standalone:
                 'जानेवारी_फेब्रुवारी_मार्च_एप्रील_मे_जून_जुलय_ऑगस्ट_सप्टेंबर_ऑक्टोबर_नोव्हेंबर_डिसेंबर'.split(
@@ -5187,7 +5192,7 @@
 
     //! moment.js locale configuration
 
-    function processRelativeTime$6(number, withoutSuffix, key, isFuture) {
+    function processRelativeTime$4(number, withoutSuffix, key, isFuture) {
         var format = {
             s: ['thoddea sekondamni', 'thodde sekond'],
             ss: [number + ' sekondamni', number + ' sekond'],
@@ -5205,7 +5210,7 @@
         return isFuture ? format[key][0] : format[key][1];
     }
 
-    moment.defineLocale('gom-latn', {
+    moment__default["default"].defineLocale('gom-latn', {
         months: {
             standalone:
                 'Janer_Febrer_Mars_Abril_Mai_Jun_Julai_Agost_Setembr_Otubr_Novembr_Dezembr'.split(
@@ -5243,18 +5248,18 @@
         relativeTime: {
             future: '%s',
             past: '%s adim',
-            s: processRelativeTime$6,
-            ss: processRelativeTime$6,
-            m: processRelativeTime$6,
-            mm: processRelativeTime$6,
-            h: processRelativeTime$6,
-            hh: processRelativeTime$6,
-            d: processRelativeTime$6,
-            dd: processRelativeTime$6,
-            M: processRelativeTime$6,
-            MM: processRelativeTime$6,
-            y: processRelativeTime$6,
-            yy: processRelativeTime$6,
+            s: processRelativeTime$4,
+            ss: processRelativeTime$4,
+            m: processRelativeTime$4,
+            mm: processRelativeTime$4,
+            h: processRelativeTime$4,
+            hh: processRelativeTime$4,
+            d: processRelativeTime$4,
+            dd: processRelativeTime$4,
+            M: processRelativeTime$4,
+            MM: processRelativeTime$4,
+            y: processRelativeTime$4,
+            yy: processRelativeTime$4,
         },
         dayOfMonthOrdinalParse: /\d{1,2}(er)/,
         ordinal: function (number, period) {
@@ -5315,7 +5320,7 @@
         );
     }
 
-    moment.defineLocale('gr', {
+    moment__default["default"].defineLocale('gr', {
         monthsNominativeEl:
             'Ιανουάριος_Φεβρουάριος_Μάρτιος_Απρίλιος_Μάιος_Ιούνιος_Ιούλιος_Αύγουστος_Σεπτέμβριος_Οκτώβριος_Νοέμβριος_Δεκέμβριος'.split(
                 '_'
@@ -5411,7 +5416,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$8 = {
+    var symbolMap$9 = {
             1: '૧',
             2: '૨',
             3: '૩',
@@ -5423,7 +5428,7 @@
             9: '૯',
             0: '૦',
         },
-        numberMap$7 = {
+        numberMap$9 = {
             '૧': '1',
             '૨': '2',
             '૩': '3',
@@ -5436,7 +5441,7 @@
             '૦': '0',
         };
 
-    moment.defineLocale('gu', {
+    moment__default["default"].defineLocale('gu', {
         months: 'જાન્યુઆરી_ફેબ્રુઆરી_માર્ચ_એપ્રિલ_મે_જૂન_જુલાઈ_ઑગસ્ટ_સપ્ટેમ્બર_ઑક્ટ્બર_નવેમ્બર_ડિસેમ્બર'.split(
             '_'
         ),
@@ -5484,12 +5489,12 @@
         },
         preparse: function (string) {
             return string.replace(/[૧૨૩૪૫૬૭૮૯૦]/g, function (match) {
-                return numberMap$7[match];
+                return numberMap$9[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$8[match];
+                return symbolMap$9[match];
             });
         },
         // Gujarati notation for meridiems are quite fuzzy in practice. While there exists
@@ -5530,7 +5535,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('he', {
+    moment__default["default"].defineLocale('he', {
         months: 'ינואר_פברואר_מרץ_אפריל_מאי_יוני_יולי_אוגוסט_ספטמבר_אוקטובר_נובמבר_דצמבר'.split(
             '_'
         ),
@@ -5619,7 +5624,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$9 = {
+    var symbolMap$8 = {
             1: '१',
             2: '२',
             3: '३',
@@ -5643,7 +5648,7 @@
             '९': '9',
             '०': '0',
         },
-        monthsParse$7 = [
+        monthsParse$4 = [
             /^जन/i,
             /^फ़र|फर/i,
             /^मार्च/i,
@@ -5672,7 +5677,7 @@
             /^दिस/i,
         ];
 
-    moment.defineLocale('hi', {
+    moment__default["default"].defineLocale('hi', {
         months: {
             format: 'जनवरी_फ़रवरी_मार्च_अप्रैल_मई_जून_जुलाई_अगस्त_सितम्बर_अक्टूबर_नवम्बर_दिसम्बर'.split(
                 '_'
@@ -5696,8 +5701,8 @@
             LLLL: 'dddd, D MMMM YYYY, A h:mm बजे',
         },
 
-        monthsParse: monthsParse$7,
-        longMonthsParse: monthsParse$7,
+        monthsParse: monthsParse$4,
+        longMonthsParse: monthsParse$4,
         shortMonthsParse: shortMonthsParse,
 
         monthsRegex:
@@ -5743,7 +5748,7 @@
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$9[match];
+                return symbolMap$8[match];
             });
         },
         // Hindi notation for meridiems are quite fuzzy in practice. While there exists
@@ -5784,7 +5789,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('hk', {
+    moment__default["default"].defineLocale('hk', {
         months: '一月_二月_三月_四月_五月_六月_七月_八月_九月_十月_十一月_十二月'.split(
             '_'
         ),
@@ -5879,7 +5884,7 @@
 
     //! moment.js locale configuration
 
-    function translate$3(number, withoutSuffix, key) {
+    function translate$7(number, withoutSuffix, key) {
         var result = number + ' ';
         switch (key) {
             case 'ss':
@@ -5941,7 +5946,7 @@
         }
     }
 
-    moment.defineLocale('hr', {
+    moment__default["default"].defineLocale('hr', {
         months: {
             format: 'siječnja_veljače_ožujka_travnja_svibnja_lipnja_srpnja_kolovoza_rujna_listopada_studenoga_prosinca'.split(
                 '_'
@@ -6010,17 +6015,17 @@
             future: 'za %s',
             past: 'prije %s',
             s: 'par sekundi',
-            ss: translate$3,
-            m: translate$3,
-            mm: translate$3,
-            h: translate$3,
-            hh: translate$3,
+            ss: translate$7,
+            m: translate$7,
+            mm: translate$7,
+            h: translate$7,
+            hh: translate$7,
             d: 'dan',
-            dd: translate$3,
+            dd: translate$7,
             M: 'mjesec',
-            MM: translate$3,
+            MM: translate$7,
             y: 'godinu',
-            yy: translate$3,
+            yy: translate$7,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -6034,7 +6039,7 @@
 
     var weekEndings =
         'vasárnap hétfőn kedden szerdán csütörtökön pénteken szombaton'.split(' ');
-    function translate$4(number, withoutSuffix, key, isFuture) {
+    function translate$6(number, withoutSuffix, key, isFuture) {
         var num = number;
         switch (key) {
             case 's':
@@ -6077,7 +6082,7 @@
         );
     }
 
-    moment.defineLocale('hu', {
+    moment__default["default"].defineLocale('hu', {
         months: 'január_február_március_április_május_június_július_augusztus_szeptember_október_november_december'.split(
             '_'
         ),
@@ -6123,18 +6128,18 @@
         relativeTime: {
             future: '%s múlva',
             past: '%s',
-            s: translate$4,
-            ss: translate$4,
-            m: translate$4,
-            mm: translate$4,
-            h: translate$4,
-            hh: translate$4,
-            d: translate$4,
-            dd: translate$4,
-            M: translate$4,
-            MM: translate$4,
-            y: translate$4,
-            yy: translate$4,
+            s: translate$6,
+            ss: translate$6,
+            m: translate$6,
+            mm: translate$6,
+            h: translate$6,
+            hh: translate$6,
+            d: translate$6,
+            dd: translate$6,
+            M: translate$6,
+            MM: translate$6,
+            y: translate$6,
+            yy: translate$6,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -6146,7 +6151,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('id', {
+    moment__default["default"].defineLocale('id', {
         months: 'Januari_Februari_Maret_April_Mei_Juni_Juli_Agustus_September_Oktober_November_Desember'.split(
             '_'
         ),
@@ -6218,7 +6223,7 @@
 
     //! moment.js locale configuration
 
-    function plural$2(n) {
+    function plural$4(n) {
         if (n % 100 === 11) {
             return true;
         } else if (n % 10 === 1) {
@@ -6234,7 +6239,7 @@
                     ? 'nokkrar sekúndur'
                     : 'nokkrum sekúndum';
             case 'ss':
-                if (plural$2(number)) {
+                if (plural$4(number)) {
                     return (
                         result +
                         (withoutSuffix || isFuture ? 'sekúndur' : 'sekúndum')
@@ -6244,7 +6249,7 @@
             case 'm':
                 return withoutSuffix ? 'mínúta' : 'mínútu';
             case 'mm':
-                if (plural$2(number)) {
+                if (plural$4(number)) {
                     return (
                         result + (withoutSuffix || isFuture ? 'mínútur' : 'mínútum')
                     );
@@ -6253,7 +6258,7 @@
                 }
                 return result + 'mínútu';
             case 'hh':
-                if (plural$2(number)) {
+                if (plural$4(number)) {
                     return (
                         result +
                         (withoutSuffix || isFuture
@@ -6268,7 +6273,7 @@
                 }
                 return isFuture ? 'dag' : 'degi';
             case 'dd':
-                if (plural$2(number)) {
+                if (plural$4(number)) {
                     if (withoutSuffix) {
                         return result + 'dagar';
                     }
@@ -6283,7 +6288,7 @@
                 }
                 return isFuture ? 'mánuð' : 'mánuði';
             case 'MM':
-                if (plural$2(number)) {
+                if (plural$4(number)) {
                     if (withoutSuffix) {
                         return result + 'mánuðir';
                     }
@@ -6295,14 +6300,14 @@
             case 'y':
                 return withoutSuffix || isFuture ? 'ár' : 'ári';
             case 'yy':
-                if (plural$2(number)) {
+                if (plural$4(number)) {
                     return result + (withoutSuffix || isFuture ? 'ár' : 'árum');
                 }
                 return result + (withoutSuffix || isFuture ? 'ár' : 'ári');
         }
     }
 
-    moment.defineLocale('is', {
+    moment__default["default"].defineLocale('is', {
         months: 'janúar_febrúar_mars_apríl_maí_júní_júlí_ágúst_september_október_nóvember_desember'.split(
             '_'
         ),
@@ -6355,7 +6360,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('it-ch', {
+    moment__default["default"].defineLocale('it-ch', {
         months: 'gennaio_febbraio_marzo_aprile_maggio_giugno_luglio_agosto_settembre_ottobre_novembre_dicembre'.split(
             '_'
         ),
@@ -6416,7 +6421,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('it', {
+    moment__default["default"].defineLocale('it', {
         months: 'gennaio_febbraio_marzo_aprile_maggio_giugno_luglio_agosto_settembre_ottobre_novembre_dicembre'.split(
             '_'
         ),
@@ -6517,7 +6522,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ja', {
+    moment__default["default"].defineLocale('ja', {
         eras: [
             {
                 since: '2019-05-01',
@@ -6662,7 +6667,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('jv', {
+    moment__default["default"].defineLocale('jv', {
         months: 'Januari_Februari_Maret_April_Mei_Juni_Juli_Agustus_September_Oktober_Nopember_Desember'.split(
             '_'
         ),
@@ -6734,7 +6739,7 @@
 
     //! moment.js locale configuration
 
-    var suffixes$1 = {
+    var suffixes$4 = {
         0: '-ші',
         1: '-ші',
         2: '-ші',
@@ -6757,7 +6762,7 @@
         100: '-ші',
     };
 
-    moment.defineLocale('kk', {
+    moment__default["default"].defineLocale('kk', {
         months: 'қаңтар_ақпан_наурыз_сәуір_мамыр_маусым_шілде_тамыз_қыркүйек_қазан_қараша_желтоқсан'.split(
             '_'
         ),
@@ -6803,7 +6808,7 @@
         ordinal: function (number) {
             var a = number % 10,
                 b = number >= 100 ? 100 : null;
-            return number + (suffixes$1[number] || suffixes$1[a] || suffixes$1[b]);
+            return number + (suffixes$4[number] || suffixes$4[a] || suffixes$4[b]);
         },
         week: {
             dow: 1, // Monday is the first day of the week.
@@ -6813,7 +6818,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$a = {
+    var symbolMap$7 = {
             1: '១',
             2: '២',
             3: '៣',
@@ -6825,7 +6830,7 @@
             9: '៩',
             0: '០',
         },
-        numberMap$9 = {
+        numberMap$7 = {
             '១': '1',
             '២': '2',
             '៣': '3',
@@ -6838,7 +6843,7 @@
             '០': '0',
         };
 
-    moment.defineLocale('km', {
+    moment__default["default"].defineLocale('km', {
         months: 'មករា_កុម្ភៈ_មីនា_មេសា_ឧសភា_មិថុនា_កក្កដា_សីហា_កញ្ញា_តុលា_វិច្ឆិកា_ធ្នូ'.split(
             '_'
         ),
@@ -6897,12 +6902,12 @@
         ordinal: 'ទី%d',
         preparse: function (string) {
             return string.replace(/[១២៣៤៥៦៧៨៩០]/g, function (match) {
-                return numberMap$9[match];
+                return numberMap$7[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$a[match];
+                return symbolMap$7[match];
             });
         },
         week: {
@@ -6913,7 +6918,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$b = {
+    var symbolMap$6 = {
             1: '೧',
             2: '೨',
             3: '೩',
@@ -6925,7 +6930,7 @@
             9: '೯',
             0: '೦',
         },
-        numberMap$a = {
+        numberMap$6 = {
             '೧': '1',
             '೨': '2',
             '೩': '3',
@@ -6938,7 +6943,7 @@
             '೦': '0',
         };
 
-    moment.defineLocale('kn', {
+    moment__default["default"].defineLocale('kn', {
         months: 'ಜನವರಿ_ಫೆಬ್ರವರಿ_ಮಾರ್ಚ್_ಏಪ್ರಿಲ್_ಮೇ_ಜೂನ್_ಜುಲೈ_ಆಗಸ್ಟ್_ಸೆಪ್ಟೆಂಬರ್_ಅಕ್ಟೋಬರ್_ನವೆಂಬರ್_ಡಿಸೆಂಬರ್'.split(
             '_'
         ),
@@ -6986,12 +6991,12 @@
         },
         preparse: function (string) {
             return string.replace(/[೧೨೩೪೫೬೭೮೯೦]/g, function (match) {
-                return numberMap$a[match];
+                return numberMap$6[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$b[match];
+                return symbolMap$6[match];
             });
         },
         meridiemParse: /ರಾತ್ರಿ|ಬೆಳಿಗ್ಗೆ|ಮಧ್ಯಾಹ್ನ|ಸಂಜೆ/,
@@ -7034,7 +7039,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ko', {
+    moment__default["default"].defineLocale('ko', {
         months: '1월_2월_3월_4월_5월_6월_7월_8월_9월_10월_11월_12월'.split('_'),
         monthsShort: '1월_2월_3월_4월_5월_6월_7월_8월_9월_10월_11월_12월'.split(
             '_'
@@ -7105,7 +7110,7 @@
 
     //! moment.js locale configuration
 
-    function processRelativeTime$7(num, withoutSuffix, key, isFuture) {
+    function processRelativeTime$3(num, withoutSuffix, key, isFuture) {
         var format = {
             s: ['çend sanîye', 'çend sanîyeyan'],
             ss: [num + ' sanîye', num + ' sanîyeyan'],
@@ -7144,7 +7149,7 @@
         return 'ê';
     }
 
-    moment.defineLocale('ku-kmr', {
+    moment__default["default"].defineLocale('ku-kmr', {
         // According to the spelling rules defined by the work group of Weqfa Mezopotamyayê (Mesopotamia Foundation)
         // this should be: 'Kanûna Paşîn_Sibat_Adar_Nîsan_Gulan_Hezîran_Tîrmeh_Tebax_Îlon_Çirîya Pêşîn_Çirîya Paşîn_Kanûna Pêşîn'
         // But the names below are more well known and handy
@@ -7186,20 +7191,20 @@
         relativeTime: {
             future: 'di %s de',
             past: 'berî %s',
-            s: processRelativeTime$7,
-            ss: processRelativeTime$7,
-            m: processRelativeTime$7,
-            mm: processRelativeTime$7,
-            h: processRelativeTime$7,
-            hh: processRelativeTime$7,
-            d: processRelativeTime$7,
-            dd: processRelativeTime$7,
-            w: processRelativeTime$7,
-            ww: processRelativeTime$7,
-            M: processRelativeTime$7,
-            MM: processRelativeTime$7,
-            y: processRelativeTime$7,
-            yy: processRelativeTime$7,
+            s: processRelativeTime$3,
+            ss: processRelativeTime$3,
+            m: processRelativeTime$3,
+            mm: processRelativeTime$3,
+            h: processRelativeTime$3,
+            hh: processRelativeTime$3,
+            d: processRelativeTime$3,
+            dd: processRelativeTime$3,
+            w: processRelativeTime$3,
+            ww: processRelativeTime$3,
+            M: processRelativeTime$3,
+            MM: processRelativeTime$3,
+            y: processRelativeTime$3,
+            yy: processRelativeTime$3,
         },
         dayOfMonthOrdinalParse: /\d{1,2}(?:yê|ê|\.)/,
         ordinal: function (num, period) {
@@ -7216,7 +7221,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$c = {
+    var symbolMap$5 = {
             1: '١',
             2: '٢',
             3: '٣',
@@ -7228,7 +7233,7 @@
             9: '٩',
             0: '٠',
         },
-        numberMap$b = {
+        numberMap$5 = {
             '١': '1',
             '٢': '2',
             '٣': '3',
@@ -7240,7 +7245,7 @@
             '٩': '9',
             '٠': '0',
         },
-        months$7 = [
+        months$3 = [
             'کانونی دووەم',
             'شوبات',
             'ئازار',
@@ -7255,9 +7260,9 @@
             'كانونی یەکەم',
         ];
 
-    moment.defineLocale('ku', {
-        months: months$7,
-        monthsShort: months$7,
+    moment__default["default"].defineLocale('ku', {
+        months: months$3,
+        monthsShort: months$3,
         weekdays:
             'یه‌كشه‌ممه‌_دووشه‌ممه‌_سێشه‌ممه‌_چوارشه‌ممه‌_پێنجشه‌ممه‌_هه‌ینی_شه‌ممه‌'.split(
                 '_'
@@ -7312,14 +7317,14 @@
         preparse: function (string) {
             return string
                 .replace(/[١٢٣٤٥٦٧٨٩٠]/g, function (match) {
-                    return numberMap$b[match];
+                    return numberMap$5[match];
                 })
                 .replace(/،/g, ',');
         },
         postformat: function (string) {
             return string
                 .replace(/\d/g, function (match) {
-                    return symbolMap$c[match];
+                    return symbolMap$5[match];
                 })
                 .replace(/,/g, '،');
         },
@@ -7331,7 +7336,7 @@
 
     //! moment.js locale configuration
 
-    var suffixes$2 = {
+    var suffixes$3 = {
         0: '-чү',
         1: '-чи',
         2: '-чи',
@@ -7354,7 +7359,7 @@
         100: '-чү',
     };
 
-    moment.defineLocale('ky', {
+    moment__default["default"].defineLocale('ky', {
         months: 'январь_февраль_март_апрель_май_июнь_июль_август_сентябрь_октябрь_ноябрь_декабрь'.split(
             '_'
         ),
@@ -7402,7 +7407,7 @@
         ordinal: function (number) {
             var a = number % 10,
                 b = number >= 100 ? 100 : null;
-            return number + (suffixes$2[number] || suffixes$2[a] || suffixes$2[b]);
+            return number + (suffixes$3[number] || suffixes$3[a] || suffixes$3[b]);
         },
         week: {
             dow: 1, // Monday is the first day of the week.
@@ -7412,7 +7417,7 @@
 
     //! moment.js locale configuration
 
-    function processRelativeTime$8(number, withoutSuffix, key, isFuture) {
+    function processRelativeTime$2(number, withoutSuffix, key, isFuture) {
         var format = {
             m: ['eng Minutt', 'enger Minutt'],
             h: ['eng Stonn', 'enger Stonn'],
@@ -7478,7 +7483,7 @@
         }
     }
 
-    moment.defineLocale('lb', {
+    moment__default["default"].defineLocale('lb', {
         months: 'Januar_Februar_Mäerz_Abrëll_Mee_Juni_Juli_August_September_Oktober_November_Dezember'.split(
             '_'
         ),
@@ -7524,15 +7529,15 @@
             past: processPastTime,
             s: 'e puer Sekonnen',
             ss: '%d Sekonnen',
-            m: processRelativeTime$8,
+            m: processRelativeTime$2,
             mm: '%d Minutten',
-            h: processRelativeTime$8,
+            h: processRelativeTime$2,
             hh: '%d Stonnen',
-            d: processRelativeTime$8,
+            d: processRelativeTime$2,
             dd: '%d Deeg',
-            M: processRelativeTime$8,
+            M: processRelativeTime$2,
             MM: '%d Méint',
-            y: processRelativeTime$8,
+            y: processRelativeTime$2,
             yy: '%d Joer',
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
@@ -7545,7 +7550,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('lo', {
+    moment__default["default"].defineLocale('lo', {
         months: 'ມັງກອນ_ກຸມພາ_ມີນາ_ເມສາ_ພຶດສະພາ_ມິຖຸນາ_ກໍລະກົດ_ສິງຫາ_ກັນຍາ_ຕຸລາ_ພະຈິກ_ທັນວາ'.split(
             '_'
         ),
@@ -7608,7 +7613,7 @@
 
     //! moment.js locale configuration
 
-    var units = {
+    var units$1 = {
         ss: 'sekundė_sekundžių_sekundes',
         m: 'minutė_minutės_minutę',
         mm: 'minutės_minučių_minutes',
@@ -7639,9 +7644,9 @@
         return number % 10 === 0 || (number > 10 && number < 20);
     }
     function forms(key) {
-        return units[key].split('_');
+        return units$1[key].split('_');
     }
-    function translate$6(number, withoutSuffix, key, isFuture) {
+    function translate$4(number, withoutSuffix, key, isFuture) {
         var result = number + ' ';
         if (number === 1) {
             return (
@@ -7657,7 +7662,7 @@
             }
         }
     }
-    moment.defineLocale('lt', {
+    moment__default["default"].defineLocale('lt', {
         months: {
             format: 'sausio_vasario_kovo_balandžio_gegužės_birželio_liepos_rugpjūčio_rugsėjo_spalio_lapkričio_gruodžio'.split(
                 '_'
@@ -7706,17 +7711,17 @@
             future: 'po %s',
             past: 'prieš %s',
             s: translateSeconds,
-            ss: translate$6,
+            ss: translate$4,
             m: translateSingular,
-            mm: translate$6,
+            mm: translate$4,
             h: translateSingular,
-            hh: translate$6,
+            hh: translate$4,
             d: translateSingular,
-            dd: translate$6,
+            dd: translate$4,
             M: translateSingular,
-            MM: translate$6,
+            MM: translate$4,
             y: translateSingular,
-            yy: translate$6,
+            yy: translate$4,
         },
         dayOfMonthOrdinalParse: /\d{1,2}-oji/,
         ordinal: function (number) {
@@ -7730,7 +7735,7 @@
 
     //! moment.js locale configuration
 
-    var units$1 = {
+    var units = {
         ss: 'sekundes_sekundēm_sekunde_sekundes'.split('_'),
         m: 'minūtes_minūtēm_minūte_minūtes'.split('_'),
         mm: 'minūtes_minūtēm_minūte_minūtes'.split('_'),
@@ -7756,17 +7761,17 @@
             return number % 10 === 1 && number % 100 !== 11 ? forms[0] : forms[1];
         }
     }
-    function relativeTimeWithPlural$1(number, withoutSuffix, key) {
-        return number + ' ' + format(units$1[key], number, withoutSuffix);
+    function relativeTimeWithPlural$3(number, withoutSuffix, key) {
+        return number + ' ' + format(units[key], number, withoutSuffix);
     }
     function relativeTimeWithSingular(number, withoutSuffix, key) {
-        return format(units$1[key], number, withoutSuffix);
+        return format(units[key], number, withoutSuffix);
     }
     function relativeSeconds(number, withoutSuffix) {
         return withoutSuffix ? 'dažas sekundes' : 'dažām sekundēm';
     }
 
-    moment.defineLocale('lv', {
+    moment__default["default"].defineLocale('lv', {
         months: 'janvāris_februāris_marts_aprīlis_maijs_jūnijs_jūlijs_augusts_septembris_oktobris_novembris_decembris'.split(
             '_'
         ),
@@ -7798,17 +7803,17 @@
             future: 'pēc %s',
             past: 'pirms %s',
             s: relativeSeconds,
-            ss: relativeTimeWithPlural$1,
+            ss: relativeTimeWithPlural$3,
             m: relativeTimeWithSingular,
-            mm: relativeTimeWithPlural$1,
+            mm: relativeTimeWithPlural$3,
             h: relativeTimeWithSingular,
-            hh: relativeTimeWithPlural$1,
+            hh: relativeTimeWithPlural$3,
             d: relativeTimeWithSingular,
-            dd: relativeTimeWithPlural$1,
+            dd: relativeTimeWithPlural$3,
             M: relativeTimeWithSingular,
-            MM: relativeTimeWithPlural$1,
+            MM: relativeTimeWithPlural$3,
             y: relativeTimeWithSingular,
-            yy: relativeTimeWithPlural$1,
+            yy: relativeTimeWithPlural$3,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -7820,7 +7825,7 @@
 
     //! moment.js locale configuration
 
-    var translator = {
+    var translator$2 = {
         words: {
             //Different grammatical cases
             ss: ['sekund', 'sekunda', 'sekundi'],
@@ -7840,20 +7845,20 @@
                   : wordKey[2];
         },
         translate: function (number, withoutSuffix, key) {
-            var wordKey = translator.words[key];
+            var wordKey = translator$2.words[key];
             if (key.length === 1) {
                 return withoutSuffix ? wordKey[0] : wordKey[1];
             } else {
                 return (
                     number +
                     ' ' +
-                    translator.correctGrammaticalCase(number, wordKey)
+                    translator$2.correctGrammaticalCase(number, wordKey)
                 );
             }
         },
     };
 
-    moment.defineLocale('me', {
+    moment__default["default"].defineLocale('me', {
         months: 'januar_februar_mart_april_maj_jun_jul_avgust_septembar_oktobar_novembar_decembar'.split(
             '_'
         ),
@@ -7912,17 +7917,17 @@
             future: 'za %s',
             past: 'prije %s',
             s: 'nekoliko sekundi',
-            ss: translator.translate,
-            m: translator.translate,
-            mm: translator.translate,
-            h: translator.translate,
-            hh: translator.translate,
+            ss: translator$2.translate,
+            m: translator$2.translate,
+            mm: translator$2.translate,
+            h: translator$2.translate,
+            hh: translator$2.translate,
             d: 'dan',
-            dd: translator.translate,
+            dd: translator$2.translate,
             M: 'mjesec',
-            MM: translator.translate,
+            MM: translator$2.translate,
             y: 'godinu',
-            yy: translator.translate,
+            yy: translator$2.translate,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -7934,7 +7939,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('mi', {
+    moment__default["default"].defineLocale('mi', {
         months: 'Kohi-tāte_Hui-tanguru_Poutū-te-rangi_Paenga-whāwhā_Haratua_Pipiri_Hōngoingoi_Here-turi-kōkā_Mahuru_Whiringa-ā-nuku_Whiringa-ā-rangi_Hakihea'.split(
             '_'
         ),
@@ -7991,7 +7996,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('mk', {
+    moment__default["default"].defineLocale('mk', {
         months: 'јануари_февруари_март_април_мај_јуни_јули_август_септември_октомври_ноември_декември'.split(
             '_'
         ),
@@ -8073,7 +8078,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ml', {
+    moment__default["default"].defineLocale('ml', {
         months: 'ജനുവരി_ഫെബ്രുവരി_മാർച്ച്_ഏപ്രിൽ_മേയ്_ജൂൺ_ജൂലൈ_ഓഗസ്റ്റ്_സെപ്റ്റംബർ_ഒക്ടോബർ_നവംബർ_ഡിസംബർ'.split(
             '_'
         ),
@@ -8152,7 +8157,7 @@
 
     //! moment.js locale configuration
 
-    function translate$7(number, withoutSuffix, key, isFuture) {
+    function translate$3(number, withoutSuffix, key, isFuture) {
         switch (key) {
             case 's':
                 return withoutSuffix ? 'хэдхэн секунд' : 'хэдхэн секундын';
@@ -8178,7 +8183,7 @@
         }
     }
 
-    moment.defineLocale('mn', {
+    moment__default["default"].defineLocale('mn', {
         months: 'Нэгдүгээр сар_Хоёрдугаар сар_Гуравдугаар сар_Дөрөвдүгээр сар_Тавдугаар сар_Зургадугаар сар_Долдугаар сар_Наймдугаар сар_Есдүгээр сар_Аравдугаар сар_Арван нэгдүгээр сар_Арван хоёрдугаар сар'.split(
             '_'
         ),
@@ -8221,18 +8226,18 @@
         relativeTime: {
             future: '%s дараа',
             past: '%s өмнө',
-            s: translate$7,
-            ss: translate$7,
-            m: translate$7,
-            mm: translate$7,
-            h: translate$7,
-            hh: translate$7,
-            d: translate$7,
-            dd: translate$7,
-            M: translate$7,
-            MM: translate$7,
-            y: translate$7,
-            yy: translate$7,
+            s: translate$3,
+            ss: translate$3,
+            m: translate$3,
+            mm: translate$3,
+            h: translate$3,
+            hh: translate$3,
+            d: translate$3,
+            dd: translate$3,
+            M: translate$3,
+            MM: translate$3,
+            y: translate$3,
+            yy: translate$3,
         },
         dayOfMonthOrdinalParse: /\d{1,2} өдөр/,
         ordinal: function (number, period) {
@@ -8249,7 +8254,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$d = {
+    var symbolMap$4 = {
             1: '१',
             2: '२',
             3: '३',
@@ -8261,7 +8266,7 @@
             9: '९',
             0: '०',
         },
-        numberMap$c = {
+        numberMap$4 = {
             '१': '1',
             '२': '2',
             '३': '3',
@@ -8358,7 +8363,7 @@
         return output.replace(/%d/i, number);
     }
 
-    moment.defineLocale('mr', {
+    moment__default["default"].defineLocale('mr', {
         months: 'जानेवारी_फेब्रुवारी_मार्च_एप्रिल_मे_जून_जुलै_ऑगस्ट_सप्टेंबर_ऑक्टोबर_नोव्हेंबर_डिसेंबर'.split(
             '_'
         ),
@@ -8404,12 +8409,12 @@
         },
         preparse: function (string) {
             return string.replace(/[१२३४५६७८९०]/g, function (match) {
-                return numberMap$c[match];
+                return numberMap$4[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$d[match];
+                return symbolMap$4[match];
             });
         },
         meridiemParse: /पहाटे|सकाळी|दुपारी|सायंकाळी|रात्री/,
@@ -8448,7 +8453,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ms-my', {
+    moment__default["default"].defineLocale('ms-my', {
         months: 'Januari_Februari_Mac_April_Mei_Jun_Julai_Ogos_September_Oktober_November_Disember'.split(
             '_'
         ),
@@ -8520,7 +8525,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ms', {
+    moment__default["default"].defineLocale('ms', {
         months: 'Januari_Februari_Mac_April_Mei_Jun_Julai_Ogos_September_Oktober_November_Disember'.split(
             '_'
         ),
@@ -8592,7 +8597,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('mt', {
+    moment__default["default"].defineLocale('mt', {
         months: 'Jannar_Frar_Marzu_April_Mejju_Ġunju_Lulju_Awwissu_Settembru_Ottubru_Novembru_Diċembru'.split(
             '_'
         ),
@@ -8645,7 +8650,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$e = {
+    var symbolMap$3 = {
             1: '၁',
             2: '၂',
             3: '၃',
@@ -8657,7 +8662,7 @@
             9: '၉',
             0: '၀',
         },
-        numberMap$d = {
+        numberMap$3 = {
             '၁': '1',
             '၂': '2',
             '၃': '3',
@@ -8670,7 +8675,7 @@
             '၀': '0',
         };
 
-    moment.defineLocale('my', {
+    moment__default["default"].defineLocale('my', {
         months: 'ဇန်နဝါရီ_ဖေဖော်ဝါရီ_မတ်_ဧပြီ_မေ_ဇွန်_ဇူလိုင်_သြဂုတ်_စက်တင်ဘာ_အောက်တိုဘာ_နိုဝင်ဘာ_ဒီဇင်ဘာ'.split(
             '_'
         ),
@@ -8715,12 +8720,12 @@
         },
         preparse: function (string) {
             return string.replace(/[၁၂၃၄၅၆၇၈၉၀]/g, function (match) {
-                return numberMap$d[match];
+                return numberMap$3[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$e[match];
+                return symbolMap$3[match];
             });
         },
         week: {
@@ -8731,7 +8736,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('nb', {
+    moment__default["default"].defineLocale('nb', {
         months: 'januar_februar_mars_april_mai_juni_juli_august_september_oktober_november_desember'.split(
             '_'
         ),
@@ -8786,7 +8791,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$f = {
+    var symbolMap$2 = {
             1: '१',
             2: '२',
             3: '३',
@@ -8798,7 +8803,7 @@
             9: '९',
             0: '०',
         },
-        numberMap$e = {
+        numberMap$2 = {
             '१': '1',
             '२': '2',
             '३': '3',
@@ -8811,7 +8816,7 @@
             '०': '0',
         };
 
-    moment.defineLocale('ne', {
+    moment__default["default"].defineLocale('ne', {
         months: 'जनवरी_फेब्रुवरी_मार्च_अप्रिल_मई_जुन_जुलाई_अगष्ट_सेप्टेम्बर_अक्टोबर_नोभेम्बर_डिसेम्बर'.split(
             '_'
         ),
@@ -8836,12 +8841,12 @@
         },
         preparse: function (string) {
             return string.replace(/[१२३४५६७८९०]/g, function (match) {
-                return numberMap$e[match];
+                return numberMap$2[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$f[match];
+                return symbolMap$2[match];
             });
         },
         meridiemParse: /राति|बिहान|दिउँसो|साँझ/,
@@ -8908,7 +8913,7 @@
             'jan._feb._mrt._apr._mei_jun._jul._aug._sep._okt._nov._dec.'.split('_'),
         monthsShortWithoutDots$1 =
             'jan_feb_mrt_apr_mei_jun_jul_aug_sep_okt_nov_dec'.split('_'),
-        monthsParse$8 = [
+        monthsParse$3 = [
             /^jan/i,
             /^feb/i,
             /^(maart|mrt\.?)$/i,
@@ -8922,10 +8927,10 @@
             /^nov/i,
             /^dec/i,
         ],
-        monthsRegex$7 =
+        monthsRegex$1 =
             /^(januari|februari|maart|april|mei|ju[nl]i|augustus|september|oktober|november|december|jan\.?|feb\.?|mrt\.?|apr\.?|ju[nl]\.?|aug\.?|sep\.?|okt\.?|nov\.?|dec\.?)/i;
 
-    moment.defineLocale('nl-be', {
+    moment__default["default"].defineLocale('nl-be', {
         months: 'januari_februari_maart_april_mei_juni_juli_augustus_september_oktober_november_december'.split(
             '_'
         ),
@@ -8939,16 +8944,16 @@
             }
         },
 
-        monthsRegex: monthsRegex$7,
-        monthsShortRegex: monthsRegex$7,
+        monthsRegex: monthsRegex$1,
+        monthsShortRegex: monthsRegex$1,
         monthsStrictRegex:
             /^(januari|februari|maart|april|mei|ju[nl]i|augustus|september|oktober|november|december)/i,
         monthsShortStrictRegex:
             /^(jan\.?|feb\.?|mrt\.?|apr\.?|mei|ju[nl]\.?|aug\.?|sep\.?|okt\.?|nov\.?|dec\.?)/i,
 
-        monthsParse: monthsParse$8,
-        longMonthsParse: monthsParse$8,
-        shortMonthsParse: monthsParse$8,
+        monthsParse: monthsParse$3,
+        longMonthsParse: monthsParse$3,
+        shortMonthsParse: monthsParse$3,
 
         weekdays:
             'zondag_maandag_dinsdag_woensdag_donderdag_vrijdag_zaterdag'.split('_'),
@@ -9002,11 +9007,11 @@
 
     //! moment.js locale configuration
 
-    var monthsShortWithDots$2 =
+    var monthsShortWithDots =
             'jan._feb._mrt._apr._mei_jun._jul._aug._sep._okt._nov._dec.'.split('_'),
-        monthsShortWithoutDots$2 =
+        monthsShortWithoutDots =
             'jan_feb_mrt_apr_mei_jun_jul_aug_sep_okt_nov_dec'.split('_'),
-        monthsParse$9 = [
+        monthsParse$2 = [
             /^jan/i,
             /^feb/i,
             /^(maart|mrt\.?)$/i,
@@ -9020,33 +9025,33 @@
             /^nov/i,
             /^dec/i,
         ],
-        monthsRegex$8 =
+        monthsRegex =
             /^(januari|februari|maart|april|mei|ju[nl]i|augustus|september|oktober|november|december|jan\.?|feb\.?|mrt\.?|apr\.?|ju[nl]\.?|aug\.?|sep\.?|okt\.?|nov\.?|dec\.?)/i;
 
-    moment.defineLocale('nl', {
+    moment__default["default"].defineLocale('nl', {
         months: 'januari_februari_maart_april_mei_juni_juli_augustus_september_oktober_november_december'.split(
             '_'
         ),
         monthsShort: function (m, format) {
             if (!m) {
-                return monthsShortWithDots$2;
+                return monthsShortWithDots;
             } else if (/-MMM-/.test(format)) {
-                return monthsShortWithoutDots$2[m.month()];
+                return monthsShortWithoutDots[m.month()];
             } else {
-                return monthsShortWithDots$2[m.month()];
+                return monthsShortWithDots[m.month()];
             }
         },
 
-        monthsRegex: monthsRegex$8,
-        monthsShortRegex: monthsRegex$8,
+        monthsRegex: monthsRegex,
+        monthsShortRegex: monthsRegex,
         monthsStrictRegex:
             /^(januari|februari|maart|april|mei|ju[nl]i|augustus|september|oktober|november|december)/i,
         monthsShortStrictRegex:
             /^(jan\.?|feb\.?|mrt\.?|apr\.?|mei|ju[nl]\.?|aug\.?|sep\.?|okt\.?|nov\.?|dec\.?)/i,
 
-        monthsParse: monthsParse$9,
-        longMonthsParse: monthsParse$9,
-        shortMonthsParse: monthsParse$9,
+        monthsParse: monthsParse$2,
+        longMonthsParse: monthsParse$2,
+        shortMonthsParse: monthsParse$2,
 
         weekdays:
             'zondag_maandag_dinsdag_woensdag_donderdag_vrijdag_zaterdag'.split('_'),
@@ -9102,7 +9107,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('nn', {
+    moment__default["default"].defineLocale('nn', {
         months: 'januar_februar_mars_april_mai_juni_juli_august_september_oktober_november_desember'.split(
             '_'
         ),
@@ -9157,7 +9162,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('oc-lnc', {
+    moment__default["default"].defineLocale('oc-lnc', {
         months: {
             standalone:
                 'genièr_febrièr_març_abril_mai_junh_julhet_agost_setembre_octòbre_novembre_decembre'.split(
@@ -9239,7 +9244,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$g = {
+    var symbolMap$1 = {
             1: '੧',
             2: '੨',
             3: '੩',
@@ -9251,7 +9256,7 @@
             9: '੯',
             0: '੦',
         },
-        numberMap$f = {
+        numberMap$1 = {
             '੧': '1',
             '੨': '2',
             '੩': '3',
@@ -9264,7 +9269,7 @@
             '੦': '0',
         };
 
-    moment.defineLocale('pa-in', {
+    moment__default["default"].defineLocale('pa-in', {
         // There are months name as per Nanakshahi Calendar but they are not used as rigidly in modern Punjabi.
         months: 'ਜਨਵਰੀ_ਫ਼ਰਵਰੀ_ਮਾਰਚ_ਅਪ੍ਰੈਲ_ਮਈ_ਜੂਨ_ਜੁਲਾਈ_ਅਗਸਤ_ਸਤੰਬਰ_ਅਕਤੂਬਰ_ਨਵੰਬਰ_ਦਸੰਬਰ'.split(
             '_'
@@ -9312,12 +9317,12 @@
         },
         preparse: function (string) {
             return string.replace(/[੧੨੩੪੫੬੭੮੯੦]/g, function (match) {
-                return numberMap$f[match];
+                return numberMap$1[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$g[match];
+                return symbolMap$1[match];
             });
         },
         // Punjabi notation for meridiems are quite fuzzy in practice. While there exists
@@ -9366,7 +9371,7 @@
             'stycznia_lutego_marca_kwietnia_maja_czerwca_lipca_sierpnia_września_października_listopada_grudnia'.split(
                 '_'
             ),
-        monthsParse$a = [
+        monthsParse$1 = [
             /^sty/i,
             /^lut/i,
             /^mar/i,
@@ -9383,7 +9388,7 @@
     function plural$3(n) {
         return n % 10 < 5 && n % 10 > 1 && ~~(n / 10) % 10 !== 1;
     }
-    function translate$8(number, withoutSuffix, key) {
+    function translate$2(number, withoutSuffix, key) {
         var result = number + ' ';
         switch (key) {
             case 'ss':
@@ -9405,7 +9410,7 @@
         }
     }
 
-    moment.defineLocale('pl', {
+    moment__default["default"].defineLocale('pl', {
         months: function (momentToFormat, format) {
             if (!momentToFormat) {
                 return monthsNominative;
@@ -9416,9 +9421,9 @@
             }
         },
         monthsShort: 'sty_lut_mar_kwi_maj_cze_lip_sie_wrz_paź_lis_gru'.split('_'),
-        monthsParse: monthsParse$a,
-        longMonthsParse: monthsParse$a,
-        shortMonthsParse: monthsParse$a,
+        monthsParse: monthsParse$1,
+        longMonthsParse: monthsParse$1,
+        shortMonthsParse: monthsParse$1,
         weekdays:
             'niedziela_poniedziałek_wtorek_środa_czwartek_piątek_sobota'.split('_'),
         weekdaysShort: 'ndz_pon_wt_śr_czw_pt_sob'.split('_'),
@@ -9471,19 +9476,19 @@
             future: 'za %s',
             past: '%s temu',
             s: 'kilka sekund',
-            ss: translate$8,
-            m: translate$8,
-            mm: translate$8,
-            h: translate$8,
-            hh: translate$8,
+            ss: translate$2,
+            m: translate$2,
+            mm: translate$2,
+            h: translate$2,
+            hh: translate$2,
             d: '1 dzień',
             dd: '%d dni',
             w: 'tydzień',
-            ww: translate$8,
+            ww: translate$2,
             M: 'miesiąc',
-            MM: translate$8,
+            MM: translate$2,
             y: 'rok',
-            yy: translate$8,
+            yy: translate$2,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -9495,7 +9500,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('pt-br', {
+    moment__default["default"].defineLocale('pt-br', {
         months: 'janeiro_fevereiro_março_abril_maio_junho_julho_agosto_setembro_outubro_novembro_dezembro'.split(
             '_'
         ),
@@ -9550,7 +9555,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('pt', {
+    moment__default["default"].defineLocale('pt', {
         months: 'janeiro_fevereiro_março_abril_maio_junho_julho_agosto_setembro_outubro_novembro_dezembro'.split(
             '_'
         ),
@@ -9627,7 +9632,7 @@
         return number + separator + format[key];
     }
 
-    moment.defineLocale('ro', {
+    moment__default["default"].defineLocale('ro', {
         months: 'ianuarie_februarie_martie_aprilie_mai_iunie_iulie_august_septembrie_octombrie_noiembrie_decembrie'.split(
             '_'
         ),
@@ -9681,7 +9686,7 @@
 
     //! moment.js locale configuration
 
-    function plural$4(word, num) {
+    function plural$2(word, num) {
         var forms = word.split('_');
         return num % 10 === 1 && num % 100 !== 11
             ? forms[0]
@@ -9689,7 +9694,7 @@
               ? forms[1]
               : forms[2];
     }
-    function relativeTimeWithPlural$3(number, withoutSuffix, key) {
+    function relativeTimeWithPlural$1(number, withoutSuffix, key) {
         var format = {
             ss: withoutSuffix ? 'секунда_секунды_секунд' : 'секунду_секунды_секунд',
             mm: withoutSuffix ? 'минута_минуты_минут' : 'минуту_минуты_минут',
@@ -9702,10 +9707,10 @@
         if (key === 'm') {
             return withoutSuffix ? 'минута' : 'минуту';
         } else {
-            return number + ' ' + plural$4(format[key], +number);
+            return number + ' ' + plural$2(format[key], +number);
         }
     }
-    var monthsParse$b = [
+    var monthsParse = [
         /^янв/i,
         /^фев/i,
         /^мар/i,
@@ -9723,7 +9728,7 @@
     // http://new.gramota.ru/spravka/rules/139-prop : § 103
     // Сокращения месяцев: http://new.gramota.ru/spravka/buro/search-answer?s=242637
     // CLDR data:          http://www.unicode.org/cldr/charts/28/summary/ru.html#1753
-    moment.defineLocale('ru', {
+    moment__default["default"].defineLocale('ru', {
         months: {
             format: 'января_февраля_марта_апреля_мая_июня_июля_августа_сентября_октября_ноября_декабря'.split(
                 '_'
@@ -9755,9 +9760,9 @@
         },
         weekdaysShort: 'вс_пн_вт_ср_чт_пт_сб'.split('_'),
         weekdaysMin: 'вс_пн_вт_ср_чт_пт_сб'.split('_'),
-        monthsParse: monthsParse$b,
-        longMonthsParse: monthsParse$b,
-        shortMonthsParse: monthsParse$b,
+        monthsParse: monthsParse,
+        longMonthsParse: monthsParse,
+        shortMonthsParse: monthsParse,
 
         // полные названия с падежами, по три буквы, для некоторых, по 4 буквы, сокращения с точкой и без точки
         monthsRegex:
@@ -9836,19 +9841,19 @@
             future: 'через %s',
             past: '%s назад',
             s: 'несколько секунд',
-            ss: relativeTimeWithPlural$3,
-            m: relativeTimeWithPlural$3,
-            mm: relativeTimeWithPlural$3,
+            ss: relativeTimeWithPlural$1,
+            m: relativeTimeWithPlural$1,
+            mm: relativeTimeWithPlural$1,
             h: 'час',
-            hh: relativeTimeWithPlural$3,
+            hh: relativeTimeWithPlural$1,
             d: 'день',
-            dd: relativeTimeWithPlural$3,
+            dd: relativeTimeWithPlural$1,
             w: 'неделя',
-            ww: relativeTimeWithPlural$3,
+            ww: relativeTimeWithPlural$1,
             M: 'месяц',
-            MM: relativeTimeWithPlural$3,
+            MM: relativeTimeWithPlural$1,
             y: 'год',
-            yy: relativeTimeWithPlural$3,
+            yy: relativeTimeWithPlural$1,
         },
         meridiemParse: /ночи|утра|дня|вечера/i,
         isPM: function (input) {
@@ -9889,7 +9894,7 @@
 
     //! moment.js locale configuration
 
-    var months$8 = [
+    var months$2 = [
             'جنوري',
             'فيبروري',
             'مارچ',
@@ -9903,14 +9908,14 @@
             'نومبر',
             'ڊسمبر',
         ],
-        days = ['آچر', 'سومر', 'اڱارو', 'اربع', 'خميس', 'جمع', 'ڇنڇر'];
+        days$1 = ['آچر', 'سومر', 'اڱارو', 'اربع', 'خميس', 'جمع', 'ڇنڇر'];
 
-    moment.defineLocale('sd', {
-        months: months$8,
-        monthsShort: months$8,
-        weekdays: days,
-        weekdaysShort: days,
-        weekdaysMin: days,
+    moment__default["default"].defineLocale('sd', {
+        months: months$2,
+        monthsShort: months$2,
+        weekdays: days$1,
+        weekdaysShort: days$1,
+        weekdaysMin: days$1,
         longDateFormat: {
             LT: 'HH:mm',
             LTS: 'HH:mm:ss',
@@ -9967,7 +9972,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('se', {
+    moment__default["default"].defineLocale('se', {
         months: 'ođđajagemánnu_guovvamánnu_njukčamánnu_cuoŋománnu_miessemánnu_geassemánnu_suoidnemánnu_borgemánnu_čakčamánnu_golggotmánnu_skábmamánnu_juovlamánnu'.split(
             '_'
         ),
@@ -10022,7 +10027,7 @@
     //! moment.js locale configuration
 
     /*jshint -W100*/
-    moment.defineLocale('si', {
+    moment__default["default"].defineLocale('si', {
         months: 'ජනවාරි_පෙබරවාරි_මාර්තු_අප්‍රේල්_මැයි_ජූනි_ජූලි_අගෝස්තු_සැප්තැම්බර්_ඔක්තෝබර්_නොවැම්බර්_දෙසැම්බර්'.split(
             '_'
         ),
@@ -10087,22 +10092,22 @@
 
     //! moment.js locale configuration
 
-    var months$9 =
+    var months$1 =
             'január_február_marec_apríl_máj_jún_júl_august_september_október_november_december'.split(
                 '_'
             ),
-        monthsShort$7 = 'jan_feb_mar_apr_máj_jún_júl_aug_sep_okt_nov_dec'.split('_');
-    function plural$5(n) {
+        monthsShort = 'jan_feb_mar_apr_máj_jún_júl_aug_sep_okt_nov_dec'.split('_');
+    function plural$1(n) {
         return n > 1 && n < 5;
     }
-    function translate$9(number, withoutSuffix, key, isFuture) {
+    function translate$1(number, withoutSuffix, key, isFuture) {
         var result = number + ' ';
         switch (key) {
             case 's': // a few seconds / in a few seconds / a few seconds ago
                 return withoutSuffix || isFuture ? 'pár sekúnd' : 'pár sekundami';
             case 'ss': // 9 seconds / in 9 seconds / 9 seconds ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$5(number) ? 'sekundy' : 'sekúnd');
+                    return result + (plural$1(number) ? 'sekundy' : 'sekúnd');
                 } else {
                     return result + 'sekundami';
                 }
@@ -10110,7 +10115,7 @@
                 return withoutSuffix ? 'minúta' : isFuture ? 'minútu' : 'minútou';
             case 'mm': // 9 minutes / in 9 minutes / 9 minutes ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$5(number) ? 'minúty' : 'minút');
+                    return result + (plural$1(number) ? 'minúty' : 'minút');
                 } else {
                     return result + 'minútami';
                 }
@@ -10118,7 +10123,7 @@
                 return withoutSuffix ? 'hodina' : isFuture ? 'hodinu' : 'hodinou';
             case 'hh': // 9 hours / in 9 hours / 9 hours ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$5(number) ? 'hodiny' : 'hodín');
+                    return result + (plural$1(number) ? 'hodiny' : 'hodín');
                 } else {
                     return result + 'hodinami';
                 }
@@ -10126,7 +10131,7 @@
                 return withoutSuffix || isFuture ? 'deň' : 'dňom';
             case 'dd': // 9 days / in 9 days / 9 days ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$5(number) ? 'dni' : 'dní');
+                    return result + (plural$1(number) ? 'dni' : 'dní');
                 } else {
                     return result + 'dňami';
                 }
@@ -10134,7 +10139,7 @@
                 return withoutSuffix || isFuture ? 'mesiac' : 'mesiacom';
             case 'MM': // 9 months / in 9 months / 9 months ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$5(number) ? 'mesiace' : 'mesiacov');
+                    return result + (plural$1(number) ? 'mesiace' : 'mesiacov');
                 } else {
                     return result + 'mesiacmi';
                 }
@@ -10142,16 +10147,16 @@
                 return withoutSuffix || isFuture ? 'rok' : 'rokom';
             case 'yy': // 9 years / in 9 years / 9 years ago
                 if (withoutSuffix || isFuture) {
-                    return result + (plural$5(number) ? 'roky' : 'rokov');
+                    return result + (plural$1(number) ? 'roky' : 'rokov');
                 } else {
                     return result + 'rokmi';
                 }
         }
     }
 
-    moment.defineLocale('sk', {
-        months: months$9,
-        monthsShort: monthsShort$7,
+    moment__default["default"].defineLocale('sk', {
+        months: months$1,
+        monthsShort: monthsShort,
         weekdays: 'nedeľa_pondelok_utorok_streda_štvrtok_piatok_sobota'.split('_'),
         weekdaysShort: 'ne_po_ut_st_št_pi_so'.split('_'),
         weekdaysMin: 'ne_po_ut_st_št_pi_so'.split('_'),
@@ -10205,18 +10210,18 @@
         relativeTime: {
             future: 'za %s',
             past: 'pred %s',
-            s: translate$9,
-            ss: translate$9,
-            m: translate$9,
-            mm: translate$9,
-            h: translate$9,
-            hh: translate$9,
-            d: translate$9,
-            dd: translate$9,
-            M: translate$9,
-            MM: translate$9,
-            y: translate$9,
-            yy: translate$9,
+            s: translate$1,
+            ss: translate$1,
+            m: translate$1,
+            mm: translate$1,
+            h: translate$1,
+            hh: translate$1,
+            d: translate$1,
+            dd: translate$1,
+            M: translate$1,
+            MM: translate$1,
+            y: translate$1,
+            yy: translate$1,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -10228,7 +10233,7 @@
 
     //! moment.js locale configuration
 
-    function processRelativeTime$9(number, withoutSuffix, key, isFuture) {
+    function processRelativeTime$1(number, withoutSuffix, key, isFuture) {
         var result = number + ' ';
         switch (key) {
             case 's':
@@ -10312,7 +10317,7 @@
         }
     }
 
-    moment.defineLocale('sl', {
+    moment__default["default"].defineLocale('sl', {
         months: 'januar_februar_marec_april_maj_junij_julij_avgust_september_oktober_november_december'.split(
             '_'
         ),
@@ -10373,18 +10378,18 @@
         relativeTime: {
             future: 'čez %s',
             past: 'pred %s',
-            s: processRelativeTime$9,
-            ss: processRelativeTime$9,
-            m: processRelativeTime$9,
-            mm: processRelativeTime$9,
-            h: processRelativeTime$9,
-            hh: processRelativeTime$9,
-            d: processRelativeTime$9,
-            dd: processRelativeTime$9,
-            M: processRelativeTime$9,
-            MM: processRelativeTime$9,
-            y: processRelativeTime$9,
-            yy: processRelativeTime$9,
+            s: processRelativeTime$1,
+            ss: processRelativeTime$1,
+            m: processRelativeTime$1,
+            mm: processRelativeTime$1,
+            h: processRelativeTime$1,
+            hh: processRelativeTime$1,
+            d: processRelativeTime$1,
+            dd: processRelativeTime$1,
+            M: processRelativeTime$1,
+            MM: processRelativeTime$1,
+            y: processRelativeTime$1,
+            yy: processRelativeTime$1,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -10441,7 +10446,7 @@
         },
     };
 
-    moment.defineLocale('sr-cyrl', {
+    moment__default["default"].defineLocale('sr-cyrl', {
         months: 'јануар_фебруар_март_април_мај_јун_јул_август_септембар_октобар_новембар_децембар'.split(
             '_'
         ),
@@ -10519,7 +10524,7 @@
 
     //! moment.js locale configuration
 
-    var translator$2 = {
+    var translator = {
         words: {
             //Different grammatical cases
             ss: ['sekunda', 'sekunde', 'sekundi'],
@@ -10545,7 +10550,7 @@
             return wordKey[2];
         },
         translate: function (number, withoutSuffix, key, isFuture) {
-            var wordKey = translator$2.words[key],
+            var wordKey = translator.words[key],
                 word;
 
             if (key.length === 1) {
@@ -10554,7 +10559,7 @@
                 return isFuture || withoutSuffix ? wordKey[0] : wordKey[1];
             }
 
-            word = translator$2.correctGrammaticalCase(number, wordKey);
+            word = translator.correctGrammaticalCase(number, wordKey);
             // Nominativ
             if (key === 'yy' && withoutSuffix && word === 'godinu') {
                 return number + ' godina';
@@ -10564,7 +10569,7 @@
         },
     };
 
-    moment.defineLocale('sr', {
+    moment__default["default"].defineLocale('sr', {
         months: 'januar_februar_mart_april_maj_jun_jul_avgust_septembar_oktobar_novembar_decembar'.split(
             '_'
         ),
@@ -10622,17 +10627,17 @@
             future: 'za %s',
             past: 'pre %s',
             s: 'nekoliko sekundi',
-            ss: translator$2.translate,
-            m: translator$2.translate,
-            mm: translator$2.translate,
-            h: translator$2.translate,
-            hh: translator$2.translate,
-            d: translator$2.translate,
-            dd: translator$2.translate,
-            M: translator$2.translate,
-            MM: translator$2.translate,
-            y: translator$2.translate,
-            yy: translator$2.translate,
+            ss: translator.translate,
+            m: translator.translate,
+            mm: translator.translate,
+            h: translator.translate,
+            hh: translator.translate,
+            d: translator.translate,
+            dd: translator.translate,
+            M: translator.translate,
+            MM: translator.translate,
+            y: translator.translate,
+            yy: translator.translate,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -10644,7 +10649,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ss', {
+    moment__default["default"].defineLocale('ss', {
         months: "Bhimbidvwane_Indlovana_Indlov'lenkhulu_Mabasa_Inkhwekhweti_Inhlaba_Kholwane_Ingci_Inyoni_Imphala_Lweti_Ingongoni".split(
             '_'
         ),
@@ -10725,7 +10730,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('sv', {
+    moment__default["default"].defineLocale('sv', {
         months: 'januari_februari_mars_april_maj_juni_juli_augusti_september_oktober_november_december'.split(
             '_'
         ),
@@ -10790,7 +10795,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('sw', {
+    moment__default["default"].defineLocale('sw', {
         months: 'Januari_Februari_Machi_Aprili_Mei_Juni_Julai_Agosti_Septemba_Oktoba_Novemba_Desemba'.split(
             '_'
         ),
@@ -10842,7 +10847,7 @@
 
     //! moment.js locale configuration
 
-    var symbolMap$h = {
+    var symbolMap = {
             1: '௧',
             2: '௨',
             3: '௩',
@@ -10854,7 +10859,7 @@
             9: '௯',
             0: '௦',
         },
-        numberMap$g = {
+        numberMap = {
             '௧': '1',
             '௨': '2',
             '௩': '3',
@@ -10867,7 +10872,7 @@
             '௦': '0',
         };
 
-    moment.defineLocale('ta', {
+    moment__default["default"].defineLocale('ta', {
         months: 'ஜனவரி_பிப்ரவரி_மார்ச்_ஏப்ரல்_மே_ஜூன்_ஜூலை_ஆகஸ்ட்_செப்டெம்பர்_அக்டோபர்_நவம்பர்_டிசம்பர்'.split(
             '_'
         ),
@@ -10921,12 +10926,12 @@
         },
         preparse: function (string) {
             return string.replace(/[௧௨௩௪௫௬௭௮௯௦]/g, function (match) {
-                return numberMap$g[match];
+                return numberMap[match];
             });
         },
         postformat: function (string) {
             return string.replace(/\d/g, function (match) {
-                return symbolMap$h[match];
+                return symbolMap[match];
             });
         },
         // refer http://ta.wikipedia.org/s/1er1
@@ -10970,7 +10975,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('te', {
+    moment__default["default"].defineLocale('te', {
         months: 'జనవరి_ఫిబ్రవరి_మార్చి_ఏప్రిల్_మే_జూన్_జులై_ఆగస్టు_సెప్టెంబర్_అక్టోబర్_నవంబర్_డిసెంబర్'.split(
             '_'
         ),
@@ -11055,7 +11060,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('tet', {
+    moment__default["default"].defineLocale('tet', {
         months: 'Janeiru_Fevereiru_Marsu_Abril_Maiu_Juñu_Jullu_Agustu_Setembru_Outubru_Novembru_Dezembru'.split(
             '_'
         ),
@@ -11118,7 +11123,7 @@
 
     //! moment.js locale configuration
 
-    var suffixes$3 = {
+    var suffixes$2 = {
         0: '-ум',
         1: '-ум',
         2: '-юм',
@@ -11143,7 +11148,7 @@
         100: '-ум',
     };
 
-    moment.defineLocale('tg', {
+    moment__default["default"].defineLocale('tg', {
         months: {
             format: 'январи_феврали_марти_апрели_майи_июни_июли_августи_сентябри_октябри_ноябри_декабри'.split(
                 '_'
@@ -11222,7 +11227,7 @@
         ordinal: function (number) {
             var a = number % 10,
                 b = number >= 100 ? 100 : null;
-            return number + (suffixes$3[number] || suffixes$3[a] || suffixes$3[b]);
+            return number + (suffixes$2[number] || suffixes$2[a] || suffixes$2[b]);
         },
         week: {
             dow: 1, // Monday is the first day of the week.
@@ -11232,7 +11237,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('th', {
+    moment__default["default"].defineLocale('th', {
         months: 'มกราคม_กุมภาพันธ์_มีนาคม_เมษายน_พฤษภาคม_มิถุนายน_กรกฎาคม_สิงหาคม_กันยายน_ตุลาคม_พฤศจิกายน_ธันวาคม'.split(
             '_'
         ),
@@ -11294,7 +11299,7 @@
 
     //! moment.js locale configuration
 
-    var suffixes$4 = {
+    var suffixes$1 = {
         1: "'inji",
         5: "'inji",
         8: "'inji",
@@ -11315,7 +11320,7 @@
         90: "'ynjy",
     };
 
-    moment.defineLocale('tk', {
+    moment__default["default"].defineLocale('tk', {
         months: 'Ýanwar_Fewral_Mart_Aprel_Maý_Iýun_Iýul_Awgust_Sentýabr_Oktýabr_Noýabr_Dekabr'.split(
             '_'
         ),
@@ -11371,7 +11376,7 @@
                     var a = number % 10,
                         b = (number % 100) - a,
                         c = number >= 100 ? 100 : null;
-                    return number + (suffixes$4[a] || suffixes$4[b] || suffixes$4[c]);
+                    return number + (suffixes$1[a] || suffixes$1[b] || suffixes$1[c]);
             }
         },
         week: {
@@ -11382,7 +11387,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('tl-ph', {
+    moment__default["default"].defineLocale('tl-ph', {
         months: 'Enero_Pebrero_Marso_Abril_Mayo_Hunyo_Hulyo_Agosto_Setyembre_Oktubre_Nobyembre_Disyembre'.split(
             '_'
         ),
@@ -11464,7 +11469,7 @@
         return time;
     }
 
-    function translate$a(number, withoutSuffix, string, isFuture) {
+    function translate(number, withoutSuffix, string, isFuture) {
         var numberNoun = numberAsNoun(number);
         switch (string) {
             case 'ss':
@@ -11499,7 +11504,7 @@
         return word === '' ? 'pagh' : word;
     }
 
-    moment.defineLocale('tlh', {
+    moment__default["default"].defineLocale('tlh', {
         months: 'tera’ jar wa’_tera’ jar cha’_tera’ jar wej_tera’ jar loS_tera’ jar vagh_tera’ jar jav_tera’ jar Soch_tera’ jar chorgh_tera’ jar Hut_tera’ jar wa’maH_tera’ jar wa’maH wa’_tera’ jar wa’maH cha’'.split(
             '_'
         ),
@@ -11535,17 +11540,17 @@
             future: translateFuture,
             past: translatePast,
             s: 'puS lup',
-            ss: translate$a,
+            ss: translate,
             m: 'wa’ tup',
-            mm: translate$a,
+            mm: translate,
             h: 'wa’ rep',
-            hh: translate$a,
+            hh: translate,
             d: 'wa’ jaj',
-            dd: translate$a,
+            dd: translate,
             M: 'wa’ jar',
-            MM: translate$a,
+            MM: translate,
             y: 'wa’ DIS',
-            yy: translate$a,
+            yy: translate,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -11557,7 +11562,7 @@
 
     //! moment.js locale configuration
 
-    var suffixes$5 = {
+    var suffixes = {
         1: "'inci",
         5: "'inci",
         8: "'inci",
@@ -11578,7 +11583,7 @@
         90: "'ıncı",
     };
 
-    moment.defineLocale('tr', {
+    moment__default["default"].defineLocale('tr', {
         months: 'Ocak_Şubat_Mart_Nisan_Mayıs_Haziran_Temmuz_Ağustos_Eylül_Ekim_Kasım_Aralık'.split(
             '_'
         ),
@@ -11648,7 +11653,7 @@
                     var a = number % 10,
                         b = (number % 100) - a,
                         c = number >= 100 ? 100 : null;
-                    return number + (suffixes$5[a] || suffixes$5[b] || suffixes$5[c]);
+                    return number + (suffixes[a] || suffixes[b] || suffixes[c]);
             }
         },
         week: {
@@ -11661,7 +11666,7 @@
 
     // After the year there should be a slash and the amount of years since December 26, 1979 in Roman numerals.
     // This is currently too difficult (maybe even impossible) to add.
-    moment.defineLocale('tzl', {
+    moment__default["default"].defineLocale('tzl', {
         months: 'Januar_Fevraglh_Març_Avrïu_Mai_Gün_Julia_Guscht_Setemvar_Listopäts_Noemvar_Zecemvar'.split(
             '_'
         ),
@@ -11699,18 +11704,18 @@
         relativeTime: {
             future: 'osprei %s',
             past: 'ja%s',
-            s: processRelativeTime$a,
-            ss: processRelativeTime$a,
-            m: processRelativeTime$a,
-            mm: processRelativeTime$a,
-            h: processRelativeTime$a,
-            hh: processRelativeTime$a,
-            d: processRelativeTime$a,
-            dd: processRelativeTime$a,
-            M: processRelativeTime$a,
-            MM: processRelativeTime$a,
-            y: processRelativeTime$a,
-            yy: processRelativeTime$a,
+            s: processRelativeTime,
+            ss: processRelativeTime,
+            m: processRelativeTime,
+            mm: processRelativeTime,
+            h: processRelativeTime,
+            hh: processRelativeTime,
+            d: processRelativeTime,
+            dd: processRelativeTime,
+            M: processRelativeTime,
+            MM: processRelativeTime,
+            y: processRelativeTime,
+            yy: processRelativeTime,
         },
         dayOfMonthOrdinalParse: /\d{1,2}\./,
         ordinal: '%d.',
@@ -11720,7 +11725,7 @@
         },
     });
 
-    function processRelativeTime$a(number, withoutSuffix, key, isFuture) {
+    function processRelativeTime(number, withoutSuffix, key, isFuture) {
         var format = {
             s: ['viensas secunds', "'iensas secunds"],
             ss: [number + ' secunds', '' + number + ' secunds'],
@@ -11744,7 +11749,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('tzm-latn', {
+    moment__default["default"].defineLocale('tzm-latn', {
         months: 'innayr_brˤayrˤ_marˤsˤ_ibrir_mayyw_ywnyw_ywlywz_ɣwšt_šwtanbir_ktˤwbrˤ_nwwanbir_dwjnbir'.split(
             '_'
         ),
@@ -11795,7 +11800,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('tzm', {
+    moment__default["default"].defineLocale('tzm', {
         months: 'ⵉⵏⵏⴰⵢⵔ_ⴱⵕⴰⵢⵕ_ⵎⴰⵕⵚ_ⵉⴱⵔⵉⵔ_ⵎⴰⵢⵢⵓ_ⵢⵓⵏⵢⵓ_ⵢⵓⵍⵢⵓⵣ_ⵖⵓⵛⵜ_ⵛⵓⵜⴰⵏⴱⵉⵔ_ⴽⵟⵓⴱⵕ_ⵏⵓⵡⴰⵏⴱⵉⵔ_ⴷⵓⵊⵏⴱⵉⵔ'.split(
             '_'
         ),
@@ -11846,7 +11851,7 @@
 
     //! moment.js locale configuration
 
-    function plural$6(word, num) {
+    function plural(word, num) {
         var forms = word.split('_');
         return num % 10 === 1 && num % 100 !== 11
             ? forms[0]
@@ -11854,7 +11859,7 @@
               ? forms[1]
               : forms[2];
     }
-    function relativeTimeWithPlural$4(number, withoutSuffix, key) {
+    function relativeTimeWithPlural(number, withoutSuffix, key) {
         var format = {
             ss: withoutSuffix ? 'секунда_секунди_секунд' : 'секунду_секунди_секунд',
             mm: withoutSuffix ? 'хвилина_хвилини_хвилин' : 'хвилину_хвилини_хвилин',
@@ -11868,7 +11873,7 @@
         } else if (key === 'h') {
             return withoutSuffix ? 'година' : 'годину';
         } else {
-            return number + ' ' + plural$6(format[key], +number);
+            return number + ' ' + plural(format[key], +number);
         }
     }
     function weekdaysCaseReplace(m, format) {
@@ -11910,7 +11915,7 @@
         };
     }
 
-    moment.defineLocale('ua', {
+    moment__default["default"].defineLocale('ua', {
         months: {
             format: 'січня_лютого_березня_квітня_травня_червня_липня_серпня_вересня_жовтня_листопада_грудня'.split(
                 '_'
@@ -11958,17 +11963,17 @@
             future: 'за %s',
             past: '%s тому',
             s: 'декілька секунд',
-            ss: relativeTimeWithPlural$4,
-            m: relativeTimeWithPlural$4,
-            mm: relativeTimeWithPlural$4,
+            ss: relativeTimeWithPlural,
+            m: relativeTimeWithPlural,
+            mm: relativeTimeWithPlural,
             h: 'годину',
-            hh: relativeTimeWithPlural$4,
+            hh: relativeTimeWithPlural,
             d: 'день',
-            dd: relativeTimeWithPlural$4,
+            dd: relativeTimeWithPlural,
             M: 'місяць',
-            MM: relativeTimeWithPlural$4,
+            MM: relativeTimeWithPlural,
             y: 'рік',
-            yy: relativeTimeWithPlural$4,
+            yy: relativeTimeWithPlural,
         },
         // M. E.: those two are virtually unused but a user might want to implement them for his/her website for some reason
         meridiemParse: /ночі|ранку|дня|вечора/,
@@ -12009,7 +12014,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('ug-cn', {
+    moment__default["default"].defineLocale('ug-cn', {
         months: 'يانۋار_فېۋرال_مارت_ئاپرېل_ماي_ئىيۇن_ئىيۇل_ئاۋغۇست_سېنتەبىر_ئۆكتەبىر_نويابىر_دېكابىر'.split(
             '_'
         ),
@@ -12117,7 +12122,7 @@
 
     //! moment.js locale configuration
 
-    var months$a = [
+    var months = [
             'جنوری',
             'فروری',
             'مارچ',
@@ -12131,14 +12136,14 @@
             'نومبر',
             'دسمبر',
         ],
-        days$1 = ['اتوار', 'پیر', 'منگل', 'بدھ', 'جمعرات', 'جمعہ', 'ہفتہ'];
+        days = ['اتوار', 'پیر', 'منگل', 'بدھ', 'جمعرات', 'جمعہ', 'ہفتہ'];
 
-    moment.defineLocale('ur', {
-        months: months$a,
-        monthsShort: months$a,
-        weekdays: days$1,
-        weekdaysShort: days$1,
-        weekdaysMin: days$1,
+    moment__default["default"].defineLocale('ur', {
+        months: months,
+        monthsShort: months,
+        weekdays: days,
+        weekdaysShort: days,
+        weekdaysMin: days,
         longDateFormat: {
             LT: 'HH:mm',
             LTS: 'HH:mm:ss',
@@ -12195,7 +12200,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('uz-latn', {
+    moment__default["default"].defineLocale('uz-latn', {
         months: 'Yanvar_Fevral_Mart_Aprel_May_Iyun_Iyul_Avgust_Sentabr_Oktabr_Noyabr_Dekabr'.split(
             '_'
         ),
@@ -12246,7 +12251,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('uz', {
+    moment__default["default"].defineLocale('uz', {
         months: 'январ_феврал_март_апрел_май_июн_июл_август_сентябр_октябр_ноябр_декабр'.split(
             '_'
         ),
@@ -12294,7 +12299,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('vi', {
+    moment__default["default"].defineLocale('vi', {
         months: 'tháng 1_tháng 2_tháng 3_tháng 4_tháng 5_tháng 6_tháng 7_tháng 8_tháng 9_tháng 10_tháng 11_tháng 12'.split(
             '_'
         ),
@@ -12370,7 +12375,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('x-pseudo', {
+    moment__default["default"].defineLocale('x-pseudo', {
         months: 'J~áñúá~rý_F~ébrú~árý_~Márc~h_Áp~ríl_~Máý_~Júñé~_Júl~ý_Áú~gúst~_Sép~témb~ér_Ó~ctób~ér_Ñ~óvém~bér_~Décé~mbér'.split(
             '_'
         ),
@@ -12440,7 +12445,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('yo', {
+    moment__default["default"].defineLocale('yo', {
         months: 'Sẹ́rẹ́_Èrèlè_Ẹrẹ̀nà_Ìgbé_Èbibi_Òkùdu_Agẹmo_Ògún_Owewe_Ọ̀wàrà_Bélú_Ọ̀pẹ̀̀'.split(
             '_'
         ),
@@ -12490,7 +12495,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('zh-cn', {
+    moment__default["default"].defineLocale('zh-cn', {
         months: '一月_二月_三月_四月_五月_六月_七月_八月_九月_十月_十一月_十二月'.split(
             '_'
         ),
@@ -12605,7 +12610,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('zh-mo', {
+    moment__default["default"].defineLocale('zh-mo', {
         months: '一月_二月_三月_四月_五月_六月_七月_八月_九月_十月_十一月_十二月'.split(
             '_'
         ),
@@ -12700,7 +12705,7 @@
 
     //! moment.js locale configuration
 
-    moment.defineLocale('zh-tw', {
+    moment__default["default"].defineLocale('zh-tw', {
         months: '一月_二月_三月_四月_五月_六月_七月_八月_九月_十月_十一月_十二月'.split(
             '_'
         ),
@@ -12793,8 +12798,9 @@
         },
     });
 
-    moment.locale('en');
+    moment__default["default"].locale('en');
 
-    return moment;
+    return moment__default["default"];
 
+    
 })));

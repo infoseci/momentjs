@@ -9,6 +9,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var months = {
@@ -98,7 +103,7 @@
         }
     }
 
-    var cs = moment.defineLocale('cs', {
+    var cs = moment__default["default"].defineLocale('cs', {
         months: months,
         monthsShort: monthsShort,
         monthsRegex: monthsRegex,
@@ -189,4 +194,5 @@
 
     return cs;
 
+    
 })));

@@ -9,6 +9,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var suffixes = {
@@ -34,7 +39,7 @@
         100: '-ші',
     };
 
-    var kk = moment.defineLocale('kk', {
+    var kk = moment__default["default"].defineLocale('kk', {
         months: 'қаңтар_ақпан_наурыз_сәуір_мамыр_маусым_шілде_тамыз_қыркүйек_қазан_қараша_желтоқсан'.split(
             '_'
         ),
@@ -90,4 +95,5 @@
 
     return kk;
 
+    
 })));

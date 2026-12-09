@@ -10,6 +10,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var suffixes = {
@@ -33,7 +38,7 @@
         90: "'ıncı",
     };
 
-    var tr = moment.defineLocale('tr', {
+    var tr = moment__default["default"].defineLocale('tr', {
         months: 'Ocak_Şubat_Mart_Nisan_Mayıs_Haziran_Temmuz_Ağustos_Eylül_Ekim_Kasım_Aralık'.split(
             '_'
         ),
@@ -114,4 +119,5 @@
 
     return tr;
 
+    
 })));

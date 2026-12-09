@@ -9,6 +9,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     function processRelativeTime(num, withoutSuffix, key, isFuture) {
@@ -50,7 +55,7 @@
         return 'ê';
     }
 
-    var kuKmr = moment.defineLocale('ku-kmr', {
+    var kuKmr = moment__default["default"].defineLocale('ku-kmr', {
         // According to the spelling rules defined by the work group of Weqfa Mezopotamyayê (Mesopotamia Foundation)
         // this should be: 'Kanûna Paşîn_Sibat_Adar_Nîsan_Gulan_Hezîran_Tîrmeh_Tebax_Îlon_Çirîya Pêşîn_Çirîya Paşîn_Kanûna Pêşîn'
         // But the names below are more well known and handy
@@ -122,4 +127,5 @@
 
     return kuKmr;
 
+    
 })));

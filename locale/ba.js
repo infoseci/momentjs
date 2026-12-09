@@ -11,6 +11,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     function processRelativeTime(number, withoutSuffix, key, isFuture) {
@@ -84,7 +89,7 @@
         }
     }
 
-    var ba = moment.defineLocale('ba', {
+    var ba = moment__default["default"].defineLocale('ba', {
         months: 'januar_februar_mart_april_maj_juni_juli_august_septembar_oktobar_novembar_decembar'.split(
             '_'
         ),
@@ -168,4 +173,5 @@
 
     return ba;
 
+    
 })));

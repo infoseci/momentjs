@@ -9,6 +9,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     function processRelativeTime(number, withoutSuffix, key, isFuture) {
@@ -29,7 +34,7 @@
         return isFuture ? format[key][0] : format[key][1];
     }
 
-    var gomDeva = moment.defineLocale('gom-deva', {
+    var gomDeva = moment__default["default"].defineLocale('gom-deva', {
         months: {
             standalone:
                 'जानेवारी_फेब्रुवारी_मार्च_एप्रील_मे_जून_जुलय_ऑगस्ट_सप्टेंबर_ऑक्टोबर_नोव्हेंबर_डिसेंबर'.split(
@@ -134,4 +139,5 @@
 
     return gomDeva;
 
+    
 })));

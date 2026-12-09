@@ -9,9 +9,14 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
-    var ja = moment.defineLocale('ja', {
+    var ja = moment__default["default"].defineLocale('ja', {
         eras: [
             {
                 since: '2019-05-01',
@@ -156,4 +161,5 @@
 
     return ja;
 
+    
 })));

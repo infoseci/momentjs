@@ -10,6 +10,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var months =
@@ -74,7 +79,7 @@
         }
     }
 
-    var sk = moment.defineLocale('sk', {
+    var sk = moment__default["default"].defineLocale('sk', {
         months: months,
         monthsShort: monthsShort,
         weekdays: 'nedeľa_pondelok_utorok_streda_štvrtok_piatok_sobota'.split('_'),
@@ -153,4 +158,5 @@
 
     return sk;
 
+    
 })));

@@ -9,6 +9,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var monthsNominative =
@@ -58,7 +63,7 @@
         }
     }
 
-    var pl = moment.defineLocale('pl', {
+    var pl = moment__default["default"].defineLocale('pl', {
         months: function (momentToFormat, format) {
             if (!momentToFormat) {
                 return monthsNominative;
@@ -148,4 +153,5 @@
 
     return pl;
 
+    
 })));

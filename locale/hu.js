@@ -10,6 +10,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var weekEndings =
@@ -57,7 +62,7 @@
         );
     }
 
-    var hu = moment.defineLocale('hu', {
+    var hu = moment__default["default"].defineLocale('hu', {
         months: 'január_február_március_április_május_június_július_augusztus_szeptember_október_november_december'.split(
             '_'
         ),
@@ -126,4 +131,5 @@
 
     return hu;
 
+    
 })));

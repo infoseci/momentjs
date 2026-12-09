@@ -9,6 +9,11 @@
    factory(global.moment)
 }(this, (function (moment) { 'use strict';
 
+
+    function _interopDefaultLegacy (e) { return e && typeof e === 'object' && 'default' in e ? e : { 'default': e }; }
+
+    var moment__default = /*#__PURE__*/_interopDefaultLegacy(moment);
+
     //! moment.js locale configuration
 
     var months = [
@@ -27,7 +32,7 @@
         ],
         days = ['آچر', 'سومر', 'اڱارو', 'اربع', 'خميس', 'جمع', 'ڇنڇر'];
 
-    var sd = moment.defineLocale('sd', {
+    var sd = moment__default["default"].defineLocale('sd', {
         months: months,
         monthsShort: months,
         weekdays: days,
@@ -89,4 +94,5 @@
 
     return sd;
 
+    
 })));
