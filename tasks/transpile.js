@@ -30,7 +30,9 @@ module.exports = function (grunt) {
     function rollupBundle(opts) {
         // entry, umdName, skipMoment
 
-        var rollupOpts = {
+        var factoryStart = '/* moment factory start */',
+            factoryEnd = '/* moment factory end */',
+            rollupOpts = {
                 input: opts.entry,
                 plugins: [
                     // babel({})
@@ -40,6 +42,11 @@ module.exports = function (grunt) {
                 format: opts.format != null ? opts.format : 'umd',
                 name: opts.umdName != null ? opts.umdName : 'not_used',
             };
+
+        if (opts.wrapBody) {
+            bundleOpts.intro = factoryStart;
+            bundleOpts.outro = factoryEnd;
+        }
 
         if (opts.skipMoment) {
             // And this is what people call progress?
@@ -60,12 +67,27 @@ module.exports = function (grunt) {
                 return bundle.generate(bundleOpts);
             })
             .then(function (result) {
-                return result.output[0].code;
+                var code = result.output[0].code,
+                    start = code.indexOf(factoryStart),
+                    end = code.lastIndexOf(factoryEnd);
+
+                if (!opts.wrapBody) {
+                    return code;
+                }
+                if (start === -1 || end <= start) {
+                    throw new Error('Could not find the Rollup factory body');
+                }
+
+                // Preserve interop helpers without depending on Rollup's wrapper.
+                // This footer matches our custom header templates.
+                return (
+                    code.slice(start + factoryStart.length, end) + '\n})));\n'
+                );
             });
     }
 
     function transpile(opts) {
-        // base, entry, skipMoment, headerFile, skipLines, target
+        // base, entry, skipMoment, headerFile, target
         var umdName =
                 opts.headerFile != null && opts.headerFile !== 'none'
                     ? 'not_used'
@@ -74,7 +96,6 @@ module.exports = function (grunt) {
                 ? opts.headerFile
                 : 'templates/default.js',
             header = getHeaderByFile(headerFile),
-            skipLines = opts.skipLines != null ? opts.skipLines : 5,
             entry = path.join(opts.base, opts.entry);
 
         return rollupBundle({
@@ -82,8 +103,9 @@ module.exports = function (grunt) {
             skipMoment: opts.skipMoment != null ? opts.skipMoment : false,
             umdName: umdName,
             format: opts.format,
+            wrapBody: header.length > 0,
         }).then(function (code) {
-            var fixed = header + code.split('\n').slice(skipLines).join('\n');
+            var fixed = header + code;
             if (opts.moveComments) {
                 fixed = collectComments(entry) + '\n\n' + fixed;
             }
@@ -105,7 +127,6 @@ module.exports = function (grunt) {
                                 entry: file,
                                 headerFile: opts.headerFile,
                                 skipMoment: opts.skipMoment,
-                                skipLines: opts.skipLines,
                                 moveComments: opts.moveComments,
                                 target: path.join(opts.targetDir, file),
                             });
@@ -141,7 +162,6 @@ module.exports = function (grunt) {
             entry: entry,
             umdName: opts.umdName || 'not_used',
             headerFile: opts.headerFile,
-            skipLines: opts.skipLines,
             moveComments: opts.moveComments,
             target: opts.target,
             skipMoment: opts.skipMoment,
@@ -176,7 +196,6 @@ module.exports = function (grunt) {
                 opts.skipMoment === true
                     ? 'templates/locale-header.js'
                     : 'templates/default.js',
-            skipLines: opts.skipMoment === true ? 7 : 5,
         });
     }
 
@@ -188,7 +207,6 @@ module.exports = function (grunt) {
             entry: 'moment.js',
             umdName: 'moment',
             target: 'build/umd/moment.js',
-            skipLines: 5,
             moveComments: true,
         })
             .then(function () {
@@ -202,7 +220,6 @@ module.exports = function (grunt) {
                     headerFile: 'templates/empty.js',
                     target: 'build/esm/moment.js',
                     format: 'es',
-                    skipLines: 0,
                     moveComments: true,
                 });
             })
@@ -214,7 +231,6 @@ module.exports = function (grunt) {
                     base: 'src',
                     pattern: 'locale/*.js',
                     headerFile: 'templates/locale-header.js',
-                    skipLines: 7,
                     moveComments: true,
                     targetDir: 'build/umd',
                     skipMoment: true,
@@ -228,7 +244,6 @@ module.exports = function (grunt) {
                     base: 'src',
                     pattern: 'test/moment/*.js',
                     headerFile: 'templates/test-header.js',
-                    skipLines: 7,
                     moveComments: true,
                     targetDir: 'build/umd',
                     skipMoment: true,
@@ -242,7 +257,6 @@ module.exports = function (grunt) {
                     base: 'src',
                     pattern: 'test/locale/*.js',
                     headerFile: 'templates/test-header.js',
-                    skipLines: 7,
                     moveComments: true,
                     targetDir: 'build/umd',
                     skipMoment: true,
